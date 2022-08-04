@@ -111,7 +111,7 @@ For other contributors use the contributor entry further down the form.
 
 **Description**
 
-Description
+<img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182768904-32bdecaa-d660-4c51-bb04-25f57942edc4.png">
 
 This is the main field where the resource can be described. Tips:
 start with a short summary of what the data is. When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
