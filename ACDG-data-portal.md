@@ -3,7 +3,7 @@ The InvenioClim repository is the Australian Climate Data Guide version of [inve
 This is a community based project managed by the ACDG `Single Access` working group. This is a group of Australian climate community self-nominated representatives. Anyone is welcome to join the group or to contribute independently to the metadata portal the group is developing. 
 
 **Wiki Index**
-* [`Single Access` group goals](https://github.com/ACDguide/invenioClim/wiki/Single-Access-working-group-goals) - describes the group goals and current progress
+* [Single Access group goals](https://github.com/ACDguide/invenioClim/wiki/Single-Access-working-group-goals) - describes the group goals and current progress
 * [Portal governance](https://github.com/ACDguide/invenioClim/wiki/Governance) - outlines the governance of the metadata portal
 * Users guidelines](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-users) - how to use the portal
    * [Search](https://github.com/ACDguide/invenioClim/wiki/How-to-query-the-portal) - how to query datasets
