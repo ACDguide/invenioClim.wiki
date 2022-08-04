@@ -5,6 +5,6 @@ This is a community based project managed by the ACDG `Single Access` working gr
 **Wiki Index**
 * [Single Access group goals](https://github.com/ACDguide/invenioClim/wiki/Single-Access-working-group-goals) - describes the group goals and current progress
 * [Portal governance](https://github.com/ACDguide/invenioClim/wiki/Governance) - outlines the governance of the metadata portal
-* Users guidelines](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-users) - how to use the portal
+* [Users guidelines](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-users) - how to use the portal
    * [Search](https://github.com/ACDguide/invenioClim/wiki/How-to-query-the-portal) - how to query datasets
-* Contributors guidelines(https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-contributors) - details how can other members of the Australian climate community contribute to the portal and/or provide feedback
+* [Contributors guidelines](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-contributors) - details how can other members of the Australian climate community contribute to the portal and/or provide feedback
