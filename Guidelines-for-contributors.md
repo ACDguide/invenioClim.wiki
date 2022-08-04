@@ -15,7 +15,8 @@ As for record corrections we will evaluate the new material and add it to the re
 
 ## Contribute new records
 
-To contribute new records to the portal you have two options
+To contribute new records to the portal you have two options: put in a request for the record to be added or joining the contributors group to add the record yourself.
+
 ### Request for a record to be added 
 You can ask us to add a dataset and/or services that we have not yet included in the portal by creating an issue on our [invenioClim repository](https://github.com/ACDguide/invenioClim/issues/new/choose).
 * [open an issue](https://github.com/ACDguide/invenioClim/issues/new/choose)
@@ -39,12 +40,9 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 
 <img width="1307" alt="Screen Shot 2022-08-04 at 2 31 49 pm" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
 
-There are some fields that are required, they are usually highlighted by a red `*`.
-We will start by listing them.
+**Files**
 
 <img width="897" alt="Screen Shot 2022-08-04 at 2 06 44 pm" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
-
-**Files**
 
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.
 As our storage is currently limited, please limit files to what is strictly essential and valuable.
@@ -57,18 +55,18 @@ Before uploading any big ( > 0.5 GB ) file please let the admin know so we can m
 Do not upload any data, we only add metadata to the records, never the actual data! 
 Also keep in mind that once you publish a record you need to create a new version to upload/remove files (see below Creating new version)
 
-<img width="901" alt="Screen Shot 2022-08-04 at 2 14 43 pm" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
-
 **DOI**
+
+<img width="901" alt="Screen Shot 2022-08-04 at 2 14 43 pm" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
 
 As we are always listing existing data <ins>you should always select `Yes`</ins>.
 If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.
 If the DOI is a pre-existing (i.e. if you selected “yes”) it can always be updated even for a  published record.
 If you accidentally selected `No` and published the record, you will notice a new DOI has been created. This DOI is not a valid Datacite DOI, however it is till used in the DB as the main identifier for the record. Hence, it is not possible to edit it anymore, as the tool prevent substantial changes to potentially authoritative records. Let the administrators know, they can edit it directly via the DB.
 
-<img width="931" alt="Screen Shot 2022-08-04 at 2 20 29 pm" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
-
 **Resource Type**
+
+<img width="931" alt="Screen Shot 2022-08-04 at 2 20 29 pm" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
 
 This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:
 * Dataset
@@ -76,7 +74,7 @@ This indicates what kind of resource is described by the record. This is one the
 * Web service
 For each one of them there are a few sub-categories like `Dataset-model output`
 Try to choose the most relevant one, or `Other` as the last resource.
-For full list and some explanation of the terms see our [Vocabularies List](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
+For full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
 
 <img width="926" alt="Screen Shot 2022-08-04 at 2 27 18 pm" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
 
@@ -126,9 +124,47 @@ start with a short summary of what the data is. When the records are listed in t
 try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. Add a reference to the related information you are going to link or files that might be uploaded. So a user understand what is their relationship to the record
 Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
 
+**Additional descriptions**
+
+<img width="915" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
+
+By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them. 
+An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. 
+Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.
+Other types of additional description are also available, use them wherever you want to make some information more visible.
+
+**License**
+
+<img width="903" alt="Screen Shot 2022-08-04 at 2 58 40 pm" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+
+By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
+
+<img width="831" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+
+The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
+
+**Contributors**
+
+As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
+
+Subjects
+
+Languages
+
+Dates
+
+Version
+
 **Saving**
+
+The fields that are required for a record to be valid are highlighted by a red `*`.
+You can still `save a draft` even if they are not filled, however the tool will print out
+a warning
 
 <img width="429" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png">
 
+and it will highlight in red all the fields that still need to be filled for the record to be valid.
+
 <img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png">
 
+Until you filled them you won't be able to publish the record.
