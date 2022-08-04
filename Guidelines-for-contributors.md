@@ -1,15 +1,19 @@
+There are two main ways contribute to this portal: 
 
+* providing a review/update of an already existing record;
+* proposing or adding new records; 
 
-You can contribute to our portal in two main ways, by proposing or adding new records or by providing a review/update of an already existing record.
-
-
-Notify erroneous or missing information in an existing record
-
-Please let us know if you spot any wrong or missing information in one of our records, we will evaluate your submission and correct/add to record where applicable.
 
 ## Contribute reviews of existing records
 
-By review we mean any document, notebook, figures etc. which can add more information on the data, not elsewhere available in the listed record.
+This includes notifying us of erroneous or missing information in an existing record or providing extra information to improve the record.
+
+If you spot any wrong or missing information in one of our records:
+* First check if anyone else has already [flagged the issue](https://github.com/ACDguide/invenioClim/labels/Record%20issue) with us 
+* If not, let us know by [creating an issue](https://github.com/ACDguide/invenioClim/issues/new/choose) on our invenioClim repository.
+* We will evaluate your submission and correct/add to record where applicable.
+
+A different kind of contribution is providing additional documentation to add value to the record. By review we mean any document, notebook, figures etc. which can add more information on the data, not elsewhere available in the listed record.
 As for record corrections we will evaluate the new material and add it to the record if suitable.
 
 
@@ -76,16 +80,18 @@ For each one of them there are a few sub-categories like `Dataset-model output`
 Try to choose the most relevant one, or `Other` as the last resource.
 For full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
 
-<img width="926" alt="Screen Shot 2022-08-04 at 2 27 18 pm" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
+
 
 **Title**
 
+<img width="926" alt="Screen Shot 2022-08-04 at 2 27 18 pm" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
+
 The resource title, use the original/official title as much as possible, as this will be used to generate citations automatically. Clearly this is not as important if the resource is not published.
 If an acronym or alternative title  is commonly used to refer to the resource use `Add titles` . Please note you need to select a title type, usually `alternative` is fine.
- 
-<img width="933" alt="Screen Shot 2022-08-04 at 2 27 54 pm" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
 
 **Publication date**
+ 
+<img width="933" alt="Screen Shot 2022-08-04 at 2 27 54 pm" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
 
 As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.
 If the record is not published, for example for a data portal use creation date if known or simply leave the current date which is used as default.
@@ -99,7 +105,7 @@ Clicking on the `add creator` will open the `Add creator` form
 
 <img width="834" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
 
-
+<br>
 All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.
 You can try to see if a name is already registered by starting typing it, as shown above.
 For name identifiers use the full url, so the scheme can be recognised. For example:
