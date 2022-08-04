@@ -37,14 +37,15 @@ If you are interested you can contribute one or more records to the portal direc
 
 Login and then start a new upload by clicking on the `+` sign next to your name or if you are in `My dashboard` page on the `New upload` button.
 
-<img width="1358" alt="Screen Shot 2022-08-04 at 2 03 02 pm" src="https://user-images.githubusercontent.com/4155949/182760491-48baf2af-51a0-4c11-8342-1c543d7513fe.png">
+<img width="1307" alt="Screen Shot 2022-08-04 at 2 31 49 pm" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
 
-There are some fields that are compulsory, they are usually highlighted by a red `*`.
+There are some fields that are required, they are usually highlighted by a red `*`.
 We will start by listing them.
 
 <img width="897" alt="Screen Shot 2022-08-04 at 2 06 44 pm" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
 
 **Files**
+
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.
 As our storage is currently limited, please limit files to what is strictly essential and valuable.
 Examples are:
@@ -56,11 +57,10 @@ Before uploading any big ( > 0.5 GB ) file please let the admin know so we can m
 Do not upload any data, we only add metadata to the records, never the actual data! 
 Also keep in mind that once you publish a record you need to create a new version to upload/remove files (see below Creating new version)
 
-
 <img width="901" alt="Screen Shot 2022-08-04 at 2 14 43 pm" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
 
+**DOI**
 
-**DOI** 
 As we are always listing existing data <ins>you should always select `Yes`</ins>.
 If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.
 If the DOI is a pre-existing (i.e. if you selected “yes”) it can always be updated even for a  published record.
@@ -68,7 +68,7 @@ If you accidentally selected `No` and published the record, you will notice a ne
 
 <img width="931" alt="Screen Shot 2022-08-04 at 2 20 29 pm" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
 
-Resource Type
+**Resource Type**
 
 This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:
 * Dataset
@@ -92,3 +92,43 @@ If an acronym or alternative title  is commonly used to refer to the resource us
 As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.
 If the record is not published, for example for a data portal use creation date if known or simply leave the current date which is used as default.
 For any date format is `YYYY-MM-DD` where both month and day can be omitted. If omitted 1st month and 1st day are assumed i.e 1980 is interpreted as 1980-01-01.
+
+**Creators**
+
+<img width="362" alt="Screen Shot 2022-08-04 at 2 36 27 pm" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
+
+Clicking on the `add creator` will open the `Add creator` form
+
+<img width="834" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
+
+
+All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.
+You can try to see if a name is already registered by starting typing it, as shown above.
+For name identifiers use the full url, so the scheme can be recognised. For example:
+`https://orcid.org/0000-0002-1234-5678` instead of `0000-0002-1234-5678`.
+Role is usually not necessary as all creators are automatically authors. However, if the creator is an organisation the `rights-holder` role might be appropriate.
+Also, if there are several authors use the `ContactPerson` role for the main contact, if known.
+As creators are used to build the citation add only the official authors in the correct order (creators rows can be swapped around).
+For other contributors use the contributor entry further down the form.
+
+**Description**
+
+Description
+
+This is the main field where the resource can be described. Tips:
+start with a short summary of what the data is. When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
+try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. Add a reference to the related information you are going to link or files that might be uploaded. So a user understand what is their relationship to the record
+Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
+
+
+This is the main field where the resource can be described. Tips:
+start with a short summary of what the data is. When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
+try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. Add a reference to the related information you are going to link or files that might be uploaded. So a user understand what is their relationship to the record
+Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
+
+**Saving**
+
+<img width="429" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png">
+
+<img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png">
+
