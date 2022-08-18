@@ -1,134 +1,175 @@
+<br>
 Login and then start a new upload by clicking on the `+` sign next to your name or if you are in `My dashboard` page on the `New upload` button.
+<br>
 
-<img width="1307" alt="Screen Shot 2022-08-04 at 2 31 49 pm" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
+<br>
+<img width="800" alt="Screen Shot 2022-08-04 at 2 31 49 pm" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
+<br>
+
+<br>
 
 **Files**
+<br>
+<img width="750" alt="Screen Shot 2022-08-04 at 2 06 44 pm" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
+<br>
 
-<img width="897" alt="Screen Shot 2022-08-04 at 2 06 44 pm" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
-
-If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.
-As our storage is currently limited, please limit files to what is strictly essential and valuable.
-Examples are:
+If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.<br>
+As our storage is currently limited, please limit files to what is strictly essential and valuable.<br>
+Examples are:<br>
 * files containing additional information not available via official records
 * reviews of the resource contributed by the community
 * notebooks and other code related to a dataset
-Files that are easily available via  a link, should be listed instead in the related information section at the bottom of the form.
-Before uploading any big ( > 0.5 GB ) file please let the admin know so we can make sure there is enough storage available
-Do not upload any data, we only add metadata to the records, never the actual data! 
+Files that are easily available via  a link, should be listed instead in the related information section at the bottom of the form.<br>
+Before uploading any big ( > 0.5 GB ) file please let the admin know so we can make sure there is enough storage available<br>
+Do not upload any data, we only add metadata to the records, never the actual data!<br> 
 Also keep in mind that once you publish a record you need to create a new version to upload/remove files (see below Creating new version)
+<br>
 
 **DOI**
+<br>
+<img width="800" alt="Screen Shot 2022-08-04 at 2 14 43 pm" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
+<br>
 
-<img width="901" alt="Screen Shot 2022-08-04 at 2 14 43 pm" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
-
-As we are always listing existing data <ins>you should always select `Yes`</ins>.
-If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.
-If the DOI is a pre-existing (i.e. if you selected “yes”) it can always be updated even for a  published record.
+As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
+If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.<br>
+If the DOI is a pre-existing (i.e., if you selected “yes”) it can always be updated even for a  published record.<br>
 If you accidentally selected `No` and published the record, you will notice a new DOI has been created. This DOI is not a valid Datacite DOI, however it is till used in the DB as the main identifier for the record. Hence, it is not possible to edit it anymore, as the tool prevent substantial changes to potentially authoritative records. Let the administrators know, they can edit it directly via the DB.
+<br><br>
 
 **Resource Type**
+<br>
+<img width="700" alt="Screen Shot 2022-08-04 at 2 20 29 pm" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
+<br>
 
-<img width="931" alt="Screen Shot 2022-08-04 at 2 20 29 pm" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
-
-This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:
+This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:<br>
 * Dataset
 * Software
 * Web service
-For each one of them there are a few sub-categories like `Dataset-model output`
-Try to choose the most relevant one, or `Other` as the last resource.
+For each one of them there are a few sub-categories like `Dataset-model output`<br>
+Try to choose the most relevant one, or `Other` as the last resource.<br>
 For full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
-
-
+<br>
 
 **Title**
+<br>
+<img width="700" alt="Screen Shot 2022-08-04 at 2 27 18 pm" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
+<br>
 
-<img width="926" alt="Screen Shot 2022-08-04 at 2 27 18 pm" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
-
-The resource title, use the original/official title as much as possible, as this will be used to generate citations automatically. Clearly this is not as important if the resource is not published.
+The resource title, use the original/official title as much as possible, as this will be used to generate citations automatically. Clearly this is not as important if the resource is not published.<br>
 If an acronym or alternative title  is commonly used to refer to the resource use `Add titles` . Please note you need to select a title type, usually `alternative` is fine.
-
+<br>
+<br>
 **Publication date**
- 
-<img width="933" alt="Screen Shot 2022-08-04 at 2 27 54 pm" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
+ <br>
+<img width="700" alt="Screen Shot 2022-08-04 at 2 27 54 pm" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
+<br>
 
-As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.
-If the record is not published, for example for a data portal use creation date if known or simply leave the current date which is used as default.
+As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.<br>
+If the record is not published, for example for a data portal use creation date if known or simply leave the current date which is used as default.<br>
 For any date format is `YYYY-MM-DD` where both month and day can be omitted. If omitted 1st month and 1st day are assumed i.e 1980 is interpreted as 1980-01-01.
-
+<br>
+<br>
 **Creators**
-
+<br>
 <img width="362" alt="Screen Shot 2022-08-04 at 2 36 27 pm" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
+<br>
 
 Clicking on the `add creator` will open the `Add creator` form
 
-<img width="834" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
+<br>
+<img width="700" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
+<br>
+<br>
+All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.<br>
+You can try to see if a name is already registered by starting typing it, as shown above.<br>
+For name identifiers use the full url, so the scheme can be recognised. For example:<br>
+`https://orcid.org/0000-0002-1234-5678` instead of `0000-0002-1234-5678`.<br>
+Role is usually not necessary as all creators are automatically authors. However, if the creator is an organisation the `rights-holder` role might be appropriate.<br>
+Also, if there are several authors use the `ContactPerson` role for the main contact, if known.<br>
+As creators are used to build the citation add only the official authors in the correct order (creators rows can be swapped around).<br>
+For other contributors use the contributor entry further down the form.
+<br>
 
 <br>
-All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.
-You can try to see if a name is already registered by starting typing it, as shown above.
-For name identifiers use the full url, so the scheme can be recognised. For example:
-`https://orcid.org/0000-0002-1234-5678` instead of `0000-0002-1234-5678`.
-Role is usually not necessary as all creators are automatically authors. However, if the creator is an organisation the `rights-holder` role might be appropriate.
-Also, if there are several authors use the `ContactPerson` role for the main contact, if known.
-As creators are used to build the citation add only the official authors in the correct order (creators rows can be swapped around).
-For other contributors use the contributor entry further down the form.
-
 **Description**
 
+<br>
 <img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182768904-32bdecaa-d660-4c51-bb04-25f57942edc4.png">
+<br>
 
-This is the main field where the resource can be described. Tips:
-start with a short summary of what the data is. When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
-try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. Add a reference to the related information you are going to link or files that might be uploaded. So a user understand what is their relationship to the record
+This is the main field where the resource can be described. Tips:<br>
+* Start with a short summary of what the data is. 
+* When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
+* Try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. 
+* Add a reference to the related information you are going to link or files that might be uploaded, so a user understand what is their relationship to the record.<br>
+
 Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
-
-
-This is the main field where the resource can be described. Tips:
-start with a short summary of what the data is. When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
-try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. Add a reference to the related information you are going to link or files that might be uploaded. So a user understand what is their relationship to the record
-Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
-
+<br>
+<br>
 **Additional descriptions**
 
+<br>
 <img width="915" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
+<br>
 
-By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them. 
-An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. 
-Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.
+By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
+An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. <br>
+Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.<br>
 Other types of additional description are also available, use them wherever you want to make some information more visible.
+<br>
 
 **License**
-
-<img width="903" alt="Screen Shot 2022-08-04 at 2 58 40 pm" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+<br>
+<img width="800" alt="Screen Shot 2022-08-04 at 2 58 40 pm" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+<br>
 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
 
+<br>
 <img width="831" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+<br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
+<br>
 
 **Contributors**
+<br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
+<br>
 
-Subjects
+**Subjects**
+<br>
+<br>
 
-Languages
+**Languages**
+<br>
+<br>
 
-Dates
+**Dates**
+<br>
+<br>
 
-Version
+**Version**
+<br>
+<br>
 
 **Saving**
+<br>
 
 The fields that are required for a record to be valid are highlighted by a red `*`.
 You can still `save a draft` even if they are not filled, however the tool will print out
 a warning
 
+<br>
 <img width="429" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png">
+<br>
 
 and it will highlight in red all the fields that still need to be filled for the record to be valid.
 
+<br>
 <img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png">
+<br>
 
 Until you filled them you won't be able to publish the record.
+****
