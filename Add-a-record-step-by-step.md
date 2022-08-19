@@ -59,6 +59,7 @@ The resource title, use the original/official title as much as possible, as this
 If an acronym or alternative title  is commonly used to refer to the resource use `Add titles` . Please note you need to select a title type, usually `alternative` is fine.
 <br>
 <br>
+
 **Publication date**
  <br>
 <img width="700" alt="Screen Shot 2022-08-04 at 2 27 54 pm" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
@@ -69,6 +70,7 @@ If the record is not published, for example for a data portal use creation date 
 For any date format is `YYYY-MM-DD` where both month and day can be omitted. If omitted 1st month and 1st day are assumed i.e 1980 is interpreted as 1980-01-01.
 <br>
 <br>
+
 **Creators**
 <br>
 <img width="362" alt="Screen Shot 2022-08-04 at 2 36 27 pm" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
@@ -94,7 +96,7 @@ For other contributors use the contributor entry further down the form.
 **Description**
 
 <br>
-<img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182768904-32bdecaa-d660-4c51-bb04-25f57942edc4.png">
+<img width="700" alt="Screen Shot 2022-08-04 at 2 38 31 pm" src="https://user-images.githubusercontent.com/4155949/185517063-cfa37e4d-d9d5-4500-8e54-9672f5743ff1.png">
 <br>
 
 This is the main field where the resource can be described. Tips:<br>
@@ -109,7 +111,7 @@ Generally make sure that by reading this a user can get a good idea of what the 
 **Additional descriptions**
 
 <br>
-<img width="915" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
+<img width="700" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
 <br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
@@ -120,13 +122,13 @@ Other types of additional description are also available, use them wherever you 
 
 **License**
 <br>
-<img width="800" alt="Screen Shot 2022-08-04 at 2 58 40 pm" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+<img width="700" alt="Screen Shot 2022-08-04 at 2 58 40 pm" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
 <br>
 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
 
 <br>
-<img width="831" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+<img width="700" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
 <br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
@@ -134,34 +136,36 @@ The custom license form includes a `title`, a ` description` for the license tex
 
 **Contributors**
 <br>
+<img width="939" alt="Screen Shot 2022-08-19 at 9 47 44 am" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
+<br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br>
 
 **Subjects**
 <br>
-<img width="918" alt="Screen Shot 2022-08-19 at 9 48 11 am" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 9 48 11 am" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br>
 Subjects are important as they are used to subset the records, so you should aim to add as many as possible but also to make sure they are correctly describing the record.<br>
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
 You can select a theme to limit the terms choices, or choose to select from all the themes available.<br>
 Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.<br>
 ```diff
-- red It is possible to type a new term, but please only choose from available ones!
+- It is possible to type a new term, but please only choose from available ones!
 ```
-<img width="932" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
 <br>
 If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br>
 
 **Languages**
 <br>
-<img width="914" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
 <br>
 
 **Dates**
 <br>
-<img width="935" alt="Screen Shot 2022-08-19 at 9 50 28 am" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 9 50 28 am" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
 
 <br>
 
