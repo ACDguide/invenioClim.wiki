@@ -140,14 +140,29 @@ As for creators but this time the role is compulsory, for an explanation of role
 
 **Subjects**
 <br>
+<img width="918" alt="Screen Shot 2022-08-19 at 9 48 11 am" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
+<br>
+Subjects are important as they are used to subset the records, so you should aim to add as many as possible but also to make sure they are correctly describing the record.<br>
+As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
+You can select a theme to limit the terms choices, or choose to select from all the themes available.<br>
+Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.<br>
+```diff
+- red It is possible to type a new term, but please only choose from available ones!
+```
+<img width="932" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
+<br>
+If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br>
 
 **Languages**
 <br>
+<img width="914" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
 <br>
 
 **Dates**
 <br>
+<img width="935" alt="Screen Shot 2022-08-19 at 9 50 28 am" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
+
 <br>
 
 **Version**
