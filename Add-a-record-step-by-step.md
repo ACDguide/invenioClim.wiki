@@ -159,6 +159,8 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
 
+<img width="921" alt="Screen Shot 2022-08-19 at 10 38 14 am" src="https://user-images.githubusercontent.com/4155949/185518554-b46a8b4e-c408-4e96-b61f-367fd484f876.png">
+
 **Languages**
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
@@ -173,6 +175,26 @@ If you want to add a new term than the correct procedure is to open an issue, so
 
 **Version**
 <br>
+<img width="934" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185518207-6d803c37-6ff1-47b6-a77e-d7ad38ff3e1a.png">
+<br>
+<br><br>
+
+**Alternate identifiers**
+<br>
+<img width="938" alt="Screen Shot 2022-08-19 at 10 37 37 am" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
+<br>
+
+
+```diff
+- At a first look this and the next field might appear as required<br>
+- (i.e., with a red `*`), but they are optional fields.<br>
+- Just close the tab if you don't want to add one.
+```
+
+**Related works**
+<br>
+<img width="921" alt="Screen Shot 2022-08-19 at 10 38 14 am" src="https://user-images.githubusercontent.com/4155949/185518129-6297f5ff-d58d-43d0-a6ef-08ae05c4822c.png">
+
 <br>
 
 **Saving**
