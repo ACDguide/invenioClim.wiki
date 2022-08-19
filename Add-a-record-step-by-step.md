@@ -127,7 +127,7 @@ Other types of additional description are also available, use them wherever you 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
 
 <br>
-<img width="500" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+<img width="500" alt="Custom license box" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
 <br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
@@ -135,7 +135,7 @@ The custom license form includes a `title`, a ` description` for the license tex
 
 **Contributors**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 9 47 44 am" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
+<img width="700" alt="Contributors section" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
 <br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
@@ -143,15 +143,14 @@ As for creators but this time the role is compulsory, for an explanation of role
 
 **Subjects**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 9 48 11 am" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
-<br>
+<img width="700" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
+<br><br>
 
 Subjects are important as they are used to subset the records, so you should aim to add as many as possible but also to make sure they are correctly describing the record.<br>
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
 
-
 <br>
-<img float="left" width="450" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available. Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.
+<img align="left" width="450" alt="Subject term selection" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available. Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.
 <br clear="left"/><br>
 
 ```diff
@@ -164,14 +163,14 @@ If you want to add a new term than the correct procedure is to open an issue, so
 
 **Languages**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
+<img width="700" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
 <br>
 Languages simply refers to the language the record is written in, only option is `English`.
 <br><br>
 
 **Dates**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 9 50 28 am" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
+<img width="700" alt="Dates field" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
 <br>
 There different kind of dates, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
 Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
@@ -180,7 +179,7 @@ Above it is shown an example on how to add ` temporal coverage`, this indicates 
 
 **Version**
 <br>
-<img width="939" alt="Screen Shot 2022-08-19 at 10 37 13 am" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
+<img width="700" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
 <br>
 
 This should indicate the version of the object you are describing in the record, not of the record itself.<br>
@@ -189,7 +188,7 @@ While `version` is an optional field you should always added where available as 
 
 **Publisher**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
+<img width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
 <br>
 
 This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, i.e. Zenodo, in a form which is suitable for a citation.
@@ -197,7 +196,7 @@ This is a required field as it is used to create the citation field, by default 
 
 **Alternate identifiers**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 10 37 37 am" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
+<img width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
 <br>
 
 
@@ -212,7 +211,7 @@ Another possible use is for unpublished resources if you want to highlight their
 
 **Related works**
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 10 38 14 am" src="https://user-images.githubusercontent.com/4155949/185518129-6297f5ff-d58d-43d0-a6ef-08ae05c4822c.png">
+<img width="700" alt="Related works section" src="https://user-images.githubusercontent.com/4155949/185518129-6297f5ff-d58d-43d0-a6ef-08ae05c4822c.png">
 <br>
 
 Related works is also optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
@@ -224,7 +223,7 @@ It is really important to avoid confusion to clarify the relationship with the d
 
 **Visibility**
 <br>
-<img float="left" width="200" alt="Screen Shot 2022-08-19 at 12 42 19 pm" src="https://user-images.githubusercontent.com/4155949/185531730-a4e5821d-2b16-452d-88d3-52c1c4dd6dfc.png"> By default visibility is public and there is no embargo on the records. As we can use communities to impose a kind of embargo until the record is ready to be shared. There shouldn't be any need to change any of these settings.
+<img align="left" width="200" alt="Visibility box" src="https://user-images.githubusercontent.com/4155949/185531730-a4e5821d-2b16-452d-88d3-52c1c4dd6dfc.png"> By default visibility is public and there is no embargo on the records. As we can use communities to impose a kind of embargo until the record is ready to be shared. There shouldn't be any need to change any of these settings.
 <br clear="left"/> 
 <br>
 
