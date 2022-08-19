@@ -73,13 +73,13 @@ For any date format is `YYYY-MM-DD` where both month and day can be omitted. If 
 
 **Creators**
 <br>
-<img width="362" alt="Screen Shot 2022-08-04 at 2 36 27 pm" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
+<img width="300" alt="Screen Shot 2022-08-04 at 2 36 27 pm" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
 <br>
 
 Clicking on the `add creator` will open the `Add creator` form
 
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
+<img width="600" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
 <br>
 <br>
 All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.<br>
@@ -91,8 +91,8 @@ Also, if there are several authors use the `ContactPerson` role for the main con
 As creators are used to build the citation add only the official authors in the correct order (creators rows can be swapped around).<br>
 For other contributors use the contributor entry further down the form.
 <br>
-
 <br>
+
 **Description**
 
 <br>
@@ -108,6 +108,7 @@ This is the main field where the resource can be described. Tips:<br>
 Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
 <br>
 <br>
+
 **Additional descriptions**
 
 <br>
@@ -118,7 +119,7 @@ By default we add two `additional descriptions` as a reminder to include any ava
 An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. <br>
 Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.<br>
 Other types of additional description are also available, use them wherever you want to make some information more visible.
-<br>
+<br><br>
 
 **License**
 <br>
@@ -132,11 +133,11 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 <br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
-<br>
+<br><br>
 
 **Contributors**
 <br>
-<img width="939" alt="Screen Shot 2022-08-19 at 9 47 44 am" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 9 47 44 am" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
 <br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
@@ -153,21 +154,23 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 ```diff
 - It is possible to type a new term, but please only choose from available ones!
 ```
+<br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
 <br>
 If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
-<br>
+<br><br>
 
 **Languages**
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
 <br>
+<br>
 
 **Dates**
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 50 28 am" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
-
 <br>
+<br><br>
 
 **Version**
 <br>
