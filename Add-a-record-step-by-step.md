@@ -127,7 +127,7 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 
 <br>
 <img width="500" alt="Custom license box" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
-<br>
+<br><br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
@@ -149,7 +149,8 @@ Subjects are important as they are used to subset the records, so you should aim
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
 
 <br>
-<img align="left" width="450" alt="Subject term selection" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available. Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.
+<img align="left" width="420" alt="Subject term selection" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available.
+Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.
 <br clear="left"/><br>
 
 ```diff
@@ -162,7 +163,7 @@ If you want to add a new term the correct procedure is to open an issue, so this
 
 **Languages**
 <br>
-<img align="left" width="500" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">Languages simply refers to the language the record is written in, only option is `English`.
+<img align="left" width="400" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">Languages simply refers to the language the record is written in, only option is `English`.
 <br><br>
 
 **Dates**
