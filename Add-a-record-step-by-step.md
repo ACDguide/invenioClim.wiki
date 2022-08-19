@@ -127,7 +127,7 @@ Other types of additional description are also available, use them wherever you 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
 
 <br>
-<img width="600" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+<img width="500" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
 <br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
@@ -148,12 +148,11 @@ As for creators but this time the role is compulsory, for an explanation of role
 
 Subjects are important as they are used to subset the records, so you should aim to add as many as possible but also to make sure they are correctly describing the record.<br>
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
-You can select a theme to limit the terms choices, or choose to select from all the themes available.<br>
-Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.<br>
+
 
 <br>
-<img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
-<br>
+<img float="left" width="450" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available. Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.
+<br clear="left"/><br>
 
 ```diff
 - While it is possible to type a new term,
@@ -168,7 +167,7 @@ If you want to add a new term than the correct procedure is to open an issue, so
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
 <br>
 Languages simply refers to the language the record is written in, only option is `English`.
-<br>
+<br><br>
 
 **Dates**
 <br>
@@ -190,7 +189,7 @@ While `version` is an optional field you should always added where available as 
 
 **Publisher**
 <br>
-<img width="934" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
 <br>
 
 This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, i.e. Zenodo, in a form which is suitable for a citation.
@@ -225,10 +224,9 @@ It is really important to avoid confusion to clarify the relationship with the d
 
 **Visibility**
 <br>
-<img float="left" width="200" alt="Screen Shot 2022-08-19 at 12 42 19 pm" src="https://user-images.githubusercontent.com/4155949/185531730-a4e5821d-2b16-452d-88d3-52c1c4dd6dfc.png">
+<img float="left" width="200" alt="Screen Shot 2022-08-19 at 12 42 19 pm" src="https://user-images.githubusercontent.com/4155949/185531730-a4e5821d-2b16-452d-88d3-52c1c4dd6dfc.png"> By default visibility is public and there is no embargo on the records. As we can use communities to impose a kind of embargo until the record is ready to be shared. There shouldn't be any need to change any of these settings.
+<br clear="left"/> 
 <br>
-By default visibility is public and there is no embargo on the records. As we can use communities to impose a kind of embargo until the record is ready to be shared. There shouldn't be any need to change any of these settings. 
-<br><br>
 
 **Saving**
 <br>
