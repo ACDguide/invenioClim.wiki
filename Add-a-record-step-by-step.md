@@ -94,7 +94,6 @@ For other contributors use the contributor entry further down the form.
 <br>
 
 **Description**
-
 <br>
 <img width="700" alt="Screen Shot 2022-08-04 at 2 38 31 pm" src="https://user-images.githubusercontent.com/4155949/185517063-cfa37e4d-d9d5-4500-8e54-9672f5743ff1.png">
 <br>
@@ -110,10 +109,9 @@ Generally make sure that by reading this a user can get a good idea of what the 
 <br>
 
 **Additional descriptions**
-
 <br>
 <img width="700" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
-<br>
+<br><br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
 An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. <br>
