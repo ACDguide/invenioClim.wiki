@@ -111,7 +111,7 @@ Generally make sure that by reading this a user can get a good idea of what the 
 **Additional descriptions**
 <br>
 <img width="700" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
-<br><br>
+<br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
 An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. <br>
@@ -139,7 +139,7 @@ The custom license form includes a `title`, a ` description` for the license tex
 <br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
-<br>
+<br><br>
 
 **Subjects**
 <br>
@@ -150,7 +150,8 @@ As shown above subjects are divided in themes, each theme has its own [controlle
 You can select a theme to limit the terms choices, or choose to select from all the themes available.<br>
 Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.<br>
 ```diff
-- It is possible to type a new term, but please only choose from available ones!
+- While it is possible to type a new term,<br>
+- please only choose from available ones!
 ```
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
