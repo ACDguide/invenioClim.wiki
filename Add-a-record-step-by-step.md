@@ -230,14 +230,12 @@ It is really important to avoid confusion to clarify the relationship with the d
 
 **Saving**
 <br>
-
-<br>
-<img width="350" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png"> The fields that are required for a record to be valid are highlighted by a red `*`.
+<img width="250" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png"> The fields that are required for a record to be valid are highlighted by a red `*`.
 You can still `save a draft` even if they are not filled, however the tool will print out
 a warning and it will highlight in red all the fields that still need to be filled for the record to be valid.
 <br clear="left"/>
 <br>
-<img align="left" width="350" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png"> Until you filled them you won't be able to publish the record.
+<img align="left" width="250" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png"> Until you filled them you won't be able to publish the record.
 <br clear="left"/><br>
 
 You can `preview` the record page before going ahead and publish, NB some features might not be fully rendered in the preview.
@@ -246,4 +244,5 @@ You can `preview` the record page before going ahead and publish, NB some featur
 **Publish**
 When you are ready simply click on the `publish` button shown above, you will be asked to confirm. As once a record is published there are some fields that cannot anymore be changed without producing a new version, it is important to make sure the following fields are correct:
 * DOI - double check you selected the doi existing option and that doi is correct!
+* Files - if you have files you want to add do it now, once you publish you cannot add/remove files without creating a new version!
 * Title - this can be changed without consequences but it might create confusion to users.
