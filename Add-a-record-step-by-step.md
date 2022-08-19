@@ -127,7 +127,7 @@ Other types of additional description are also available, use them wherever you 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
 
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+<img width="600" alt="Screen Shot 2022-08-04 at 3 03 16 pm" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
 <br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
@@ -145,17 +145,19 @@ As for creators but this time the role is compulsory, for an explanation of role
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 48 11 am" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br>
+
 Subjects are important as they are used to subset the records, so you should aim to add as many as possible but also to make sure they are correctly describing the record.<br>
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
 You can select a theme to limit the terms choices, or choose to select from all the themes available.<br>
 Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.<br>
+
+<br>
+<img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
+<br>
 ```diff
 - While it is possible to type a new term,
 - please only choose from available ones!
 ```
-<br>
-<img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
-<br>
 If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
 
@@ -173,8 +175,10 @@ If you want to add a new term than the correct procedure is to open an issue, so
 
 **Version**
 <br>
-<img width="934" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185518207-6d803c37-6ff1-47b6-a77e-d7ad38ff3e1a.png">
+<img width="939" alt="Screen Shot 2022-08-19 at 10 37 13 am" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
 <br>
+
+This should indicate the version of the object you are describing in the record, not of the record itself. 
 <br><br>
 
 **Publisher**
