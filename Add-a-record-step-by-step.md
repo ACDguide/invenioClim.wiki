@@ -138,7 +138,7 @@ The custom license form includes a `title`, a ` description` for the license tex
 <img width="700" alt="Screen Shot 2022-08-19 at 9 47 44 am" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
 <br>
 
-As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
+As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br><br>
 
 **Subjects**
@@ -154,10 +154,12 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 09 am" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">
 <br>
+
 ```diff
 - While it is possible to type a new term,
 - please only choose from available ones!
 ```
+
 If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
 
@@ -165,12 +167,16 @@ If you want to add a new term than the correct procedure is to open an issue, so
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 49 23 am" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
 <br>
+Languages simply refers to the language the record is written in, only option is `English`.
 <br>
 
 **Dates**
 <br>
 <img width="700" alt="Screen Shot 2022-08-19 at 9 50 28 am" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
 <br>
+There different kind of dates, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
+Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
+Above it is shown an example on how to add ` temporal coverage`, this indicates the temporal range for a dataset record and should be added for all datasets. If a dataset have two separate temporal ranges, use their union.
 <br><br>
 
 **Version**
@@ -187,26 +193,42 @@ While `version` is an optional field you should always added where available as 
 <img width="934" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
 <br>
 
-This is also a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, i.e. Zenodo.
+This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, i.e. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
 **Alternate identifiers**
 <br>
-<img width="938" alt="Screen Shot 2022-08-19 at 10 37 37 am" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
+<img width="700" alt="Screen Shot 2022-08-19 at 10 37 37 am" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
 <br>
 
 
-```diff
-- At a first look this and the next field might appear as required<br>
-- (i.e., with a red `*`), but they are optional fields.<br>
-- Just close the tab if you don't want to add one.
+```warning
+At a first look this and the next field might appear as required (i.e., with a red `*`), but they are optional fields. The `*` are indicating that what information is required if you add an alternate identifier. Just close the tab if you don't want to add one.
 ```
+<br>
+
+Alternate identifiers should be used for other identifiers of the resource described in the record. This could be useful for resources that have been published with an identifier different from a doi, i.e., with a handle.<br>
+Another possible use is for unpublished resources if you want to highlight their more authoritative source.
+<br><br>
 
 **Related works**
 <br>
-<img width="921" alt="Screen Shot 2022-08-19 at 10 38 14 am" src="https://user-images.githubusercontent.com/4155949/185518129-6297f5ff-d58d-43d0-a6ef-08ae05c4822c.png">
-
+<img width="700" alt="Screen Shot 2022-08-19 at 10 38 14 am" src="https://user-images.githubusercontent.com/4155949/185518129-6297f5ff-d58d-43d0-a6ef-08ae05c4822c.png">
 <br>
+
+Related works is also optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
+It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0). We tried to add some example in this document on their correct usage.<br>
+* `identifier` is the actual link;
+* `scheme` is the link type (i.e., doi, url);
+* `resource_type` indicates the kind of the linked resource, it uses and extended version of the `resource_type` vocabulary used for the record itself. See the original [Datacite metadata schema v4.4, pg 48](https://schema.datacite.org/meta/kernel-4.4/doc/DataCite-MetadataKernel_v4.4.pdf) for a full list of terms.
+<br><br>
+
+**Visibility**
+<br>
+<img float="left" width="200" alt="Screen Shot 2022-08-19 at 12 42 19 pm" src="https://user-images.githubusercontent.com/4155949/185531730-a4e5821d-2b16-452d-88d3-52c1c4dd6dfc.png">
+<br>
+By default visibility is public and there is no embargo on the records. As we can use communities to impose a kind of embargo until the record is ready to be shared. There shouldn't be any need to change any of these settings. 
+<br><br>
 
 **Saving**
 <br>
