@@ -3,14 +3,14 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 <br>
 
 <br>
-<img width="800" alt="Screen Shot 2022-08-04 at 2 31 49 pm" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
+<img width="800" alt="Login box" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
 <br>
 
 <br>
 
 **Files**
 <br>
-<img width="750" alt="Screen Shot 2022-08-04 at 2 06 44 pm" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
+<img width="750" alt="Files section" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
 <br>
 
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.<br>
@@ -27,7 +27,7 @@ Also keep in mind that once you publish a record you need to create a new versio
 
 **DOI**
 <br>
-<img width="800" alt="Screen Shot 2022-08-04 at 2 14 43 pm" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
+<img width="800" alt="DOI section" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
 <br>
 
 As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
@@ -38,7 +38,7 @@ If you accidentally selected `No` and published the record, you will notice a ne
 
 **Resource Type**
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 20 29 pm" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
+<img width="700" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
 <br>
 
 This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:<br>
@@ -52,7 +52,7 @@ For full list and some explanation of the terms see our [Vocabularies Schema](ht
 
 **Title**
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 27 18 pm" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
+<img width="700" alt="Title field" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
 <br>
 
 The resource title, use the original/official title as much as possible, as this will be used to generate citations automatically. Clearly this is not as important if the resource is not published.<br>
@@ -62,7 +62,7 @@ If an acronym or alternative title  is commonly used to refer to the resource us
 
 **Publication date**
  <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 27 54 pm" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
+<img width="700" alt="Publication date field" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
 <br>
 
 As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.<br>
@@ -73,13 +73,13 @@ For any date format is `YYYY-MM-DD` where both month and day can be omitted. If 
 
 **Creators**
 <br>
-<img width="300" alt="Screen Shot 2022-08-04 at 2 36 27 pm" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
+<img width="300" alt="Creators section" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
 <br>
 
 Clicking on the `add creator` will open the `Add creator` form
 
 <br>
-<img width="600" alt="Screen Shot 2022-08-04 at 2 35 03 pm" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
+<img width="600" alt="Add creator form" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
 <br>
 <br>
 All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.<br>
@@ -90,12 +90,11 @@ Role is usually not necessary as all creators are automatically authors. However
 Also, if there are several authors use the `ContactPerson` role for the main contact, if known.<br>
 As creators are used to build the citation add only the official authors in the correct order (creators rows can be swapped around).<br>
 For other contributors use the contributor entry further down the form.
-<br>
-<br>
+<br><br>
 
 **Description**
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 38 31 pm" src="https://user-images.githubusercontent.com/4155949/185517063-cfa37e4d-d9d5-4500-8e54-9672f5743ff1.png">
+<img width="700" alt="Description text box" src="https://user-images.githubusercontent.com/4155949/185517063-cfa37e4d-d9d5-4500-8e54-9672f5743ff1.png">
 <br>
 
 This is the main field where the resource can be described. Tips:<br>
@@ -110,7 +109,7 @@ Generally make sure that by reading this a user can get a good idea of what the 
 
 **Additional descriptions**
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 49 20 pm" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
+<img width="700" alt="Additional description text box" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
 <br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
@@ -121,7 +120,7 @@ Other types of additional description are also available, use them wherever you 
 
 **License**
 <br>
-<img width="700" alt="Screen Shot 2022-08-04 at 2 58 40 pm" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+<img width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
 <br>
 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
@@ -158,14 +157,12 @@ As shown above subjects are divided in themes, each theme has its own [controlle
 - please only choose from available ones!
 ```
 
-If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
+If you want to add a new term the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
 
 **Languages**
 <br>
-<img width="700" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">
-<br>
-Languages simply refers to the language the record is written in, only option is `English`.
+<img align="left" width="500" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">Languages simply refers to the language the record is written in, only option is `English`.
 <br><br>
 
 **Dates**
@@ -201,7 +198,10 @@ This is a required field as it is used to create the citation field, by default 
 
 
 ```warning
-At a first look this and the next field might appear as required (i.e., with a red `*`), but they are optional fields. The `*` are indicating that what information is required if you add an alternate identifier. Just close the tab if you don't want to add one.
+At a first look this and the next field might appear as required<br>
+(i.e., with a red `*`), but they are optional fields. The `*` are<br>
+indicating that what information is required if you add an alternate<br>
+identifier. Just close the tab if you don't want to add one.
 ```
 <br>
 
@@ -230,19 +230,19 @@ It is really important to avoid confusion to clarify the relationship with the d
 **Saving**
 <br>
 
-The fields that are required for a record to be valid are highlighted by a red `*`.
+<br>
+<img width="350" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png"> The fields that are required for a record to be valid are highlighted by a red `*`.
 You can still `save a draft` even if they are not filled, however the tool will print out
-a warning
-
+a warning and it will highlight in red all the fields that still need to be filled for the record to be valid.
+<br clear="left"/>
 <br>
-<img width="429" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png">
-<br>
+<img align="left" width="350" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png"> Until you filled them you won't be able to publish the record.
+<br clear="left"/><br>
 
-and it will highlight in red all the fields that still need to be filled for the record to be valid.
+You can `preview` the record page before going ahead and publish, NB some features might not be fully rendered in the preview.
+<br><br>
 
-<br>
-<img width="627" alt="Screen Shot 2022-08-04 at 2 40 55 pm" src="https://user-images.githubusercontent.com/4155949/182765324-5d561629-ffbc-46d7-ab43-4a9f15ef419c.png">
-<br>
-
-Until you filled them you won't be able to publish the record.
-****
+**Publish**
+When you are ready simply click on the `publish` button shown above, you will be asked to confirm. As once a record is published there are some fields that cannot anymore be changed without producing a new version, it is important to make sure the following fields are correct:
+* DOI - double check you selected the doi existing option and that doi is correct!
+* Title - this can be changed without consequences but it might create confusion to users.
