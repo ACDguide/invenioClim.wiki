@@ -178,7 +178,8 @@ If you want to add a new term than the correct procedure is to open an issue, so
 <img width="939" alt="Screen Shot 2022-08-19 at 10 37 13 am" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
 <br>
 
-This should indicate the version of the object you are describing in the record, not of the record itself. 
+This should indicate the version of the object you are describing in the record, not of the record itself.<br>
+While `version` is an optional field you should always added where available as it will be used to form the citation field when present.
 <br><br>
 
 **Publisher**
