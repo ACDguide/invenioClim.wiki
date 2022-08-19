@@ -150,7 +150,7 @@ As shown above subjects are divided in themes, each theme has its own [controlle
 You can select a theme to limit the terms choices, or choose to select from all the themes available.<br>
 Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.<br>
 ```diff
-- While it is possible to type a new term,<br>
+- While it is possible to type a new term,
 - please only choose from available ones!
 ```
 <br>
@@ -158,8 +158,6 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 <br>
 If you want to add a new term than the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
-
-<img width="921" alt="Screen Shot 2022-08-19 at 10 38 14 am" src="https://user-images.githubusercontent.com/4155949/185518554-b46a8b4e-c408-4e96-b61f-367fd484f876.png">
 
 **Languages**
 <br>
@@ -177,6 +175,14 @@ If you want to add a new term than the correct procedure is to open an issue, so
 <br>
 <img width="934" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185518207-6d803c37-6ff1-47b6-a77e-d7ad38ff3e1a.png">
 <br>
+<br><br>
+
+**Publisher**
+<br>
+<img width="934" alt="Screen Shot 2022-08-19 at 10 37 23 am" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
+<br>
+
+This is also a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, i.e. Zenodo.
 <br><br>
 
 **Alternate identifiers**
