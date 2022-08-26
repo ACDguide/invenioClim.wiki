@@ -115,6 +115,9 @@ Generally make sure that by reading this a user can get a good idea of what the 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
 An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. <br>
 Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.<br>
+For example, as shown below, often data providers request data users to also cite a paper related to the data:<br>
+<img width="600" alt="Screen Shot 2022-08-26 at 3 34 42 pm" src="https://user-images.githubusercontent.com/4155949/186829542-5dd1d223-5a7f-40c2-8951-164958961929.png">
+<br>
 Other types of additional description are also available, use them wherever you want to make some information more visible.
 <br><br>
 
