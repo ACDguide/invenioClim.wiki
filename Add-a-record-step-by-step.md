@@ -225,20 +225,19 @@ Related works is also optional but highly recommended field. You should add here
 It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0) plus a generic term `IsRelatedTo` to use if nothing else is usitable. The table below also lists the appropriate usage for common relationships.<br>
 The terms should be interpreted with the described resource as the subject, so for example using `IsCitedBy` and linking a published paper implies that the paper cites the described resource.
 
-<b id="docs-internal-guid-715146e3-7fff-d68c-ac52-2cae39258e30" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"> 
 
-**Resource** | **Suggested relationship** | **Resource** | **Suggested relationship**
--- | -- 
-the original metadata record, i.e. a geonetwork record for a dataset published by NCI | IsIdenticalTo or IsVariantFormOf depeding on how different from original
-the github repository / data portal record for the described code/data | IsMetadataFor
-Documentation or training material | IsDocumentedBy
-a review of the resource | IsReviewedBy
-A dataset/code used as base for this resource | IsDerivedFrom 
-A dataset/code derived from this resource | IsSourceOf 
-A dataset/code required to use this data/code | Requires
-A dataset/code that is superceeded by the resource | Obsoletes
-A paper or web page describing the resource | IsDescribedBy
-</b>
+| **Resource** | **Suggested relationship** |
+|:-- | :-- |
+| the original metadata record, i.e. a geonetwork record for a dataset published by NCI | `IsIdenticalTo` or `IsVariantFormOf` depending on how different from original |
+| the data portal record or repository for the described data/code | `IsMetadataFor` |
+| documentation or training material | `IsDocumentedBy` |
+| a review of the resource | `IsReviewedBy` |
+| a dataset/code used as base for this resource | `IsDerivedFrom` | 
+| a dataset/code derived from this resource | `IsSourceOf` |
+| a dataset/code required to use this data/code | `Requires` |
+| a dataset/code that is superceeded by the resource | `Obsoletes` |
+| a paper or web page describing the resource | `IsDescribedBy` |
+
 <br><br>
 
 **Visibility**
