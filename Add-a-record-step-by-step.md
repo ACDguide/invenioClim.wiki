@@ -219,10 +219,22 @@ Another possible use is for unpublished resources if you want to highlight their
 <br>
 
 Related works is also optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
-It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0). We tried to add some example in this document on their correct usage.<br>
+It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0). The table below also shows some suggestion of appropriate usage.<br>
+
 * `identifier` is the actual link;
 * `scheme` is the link type (i.e., doi, url);
 * `resource_type` indicates the kind of the linked resource, it uses and extended version of the `resource_type` vocabulary used for the record itself. See the original [Datacite metadata schema v4.4, pg 48](https://schema.datacite.org/meta/kernel-4.4/doc/DataCite-MetadataKernel_v4.4.pdf) for a full list of terms.
+
+<b id="docs-internal-guid-715146e3-7fff-d68c-ac52-2cae39258e30" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"> 
+
+**Resource** | **Suggested relationship** | **Resource** | **Suggested relationship**
+-- | -- | -- | --
+data/code repository | is cited by this upload | A code or other software required to use this data/code | is required by this upload
+Online documentation or training | documents this upload | A dataset/code used as base for this resource| is the source this upload is derived from
+official metadata record, if the data/code is already published in another repository | is alternate identifier of this upload | A previous/new version of the same data/code | is_previous_version, is_new_version 
+publications related to the data/code:  technical reports,  paper describing the data/code | describes this upload documents this upload | Paper referencing/citing the data/code | references cites
+published data derived from this dataset, scientific paper based on the data, published data produced with this code| has this upload as its source |  |
+</b>
 <br><br>
 
 **Visibility**
