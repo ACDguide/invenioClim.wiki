@@ -101,9 +101,9 @@ This is the main field where the resource can be described. Tips:<br>
 * Start with a short summary of what the data is. 
 * When the records are listed in the main page the first couple of paragraphs of the description are shown together with the title and authors. 
 * Try to include a list of variables, the geospatial and temporal boundaries, resolution and frequency whenever applicable. 
-* Add a reference to the related information you are going to link or files that might be uploaded, so a user understand what is their relationship to the record.<br>
+* Add a reference to the related information you are going to link or files that might be uploaded, so a user understands their relationship to the record.<br>
 
-Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata record to be quite lacking, so if you start from an existing description try to enhance it if possible.
+Generally make sure that by reading this a user can get a good idea of what the resource is without having to download files. It is not uncommon for official metadata records to be quite lacking, so if you start from an existing description try to enhance it if possible.
 <br>
 <br>
 
