@@ -184,7 +184,7 @@ Above it is shown an example on how to add ` temporal coverage`, this indicates 
 <br>
 
 This should indicate the version of the object you are describing in the record, not of the record itself.<br>
-While `version` is an optional field you should always added where available as it will be used to form the citation field when present.
+While `version` is an optional field you should always add where available as it will be used to form the citation field when present.
 <br><br>
 
 **Publisher**
@@ -192,7 +192,7 @@ While `version` is an optional field you should always added where available as 
 <img width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
 <br>
 
-This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, i.e. Zenodo, in a form which is suitable for a citation.
+This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
 **Alternate identifiers**
