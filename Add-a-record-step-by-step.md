@@ -33,7 +33,7 @@ Also keep in mind that once you publish a record you need to create a new versio
 As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
 If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.<br>
 If the DOI is a pre-existing (i.e., if you selected “yes”) it can always be updated even for a  published record.<br>
-If you accidentally selected `No` and published the record, you will notice a new DOI has been created. This DOI is not a valid Datacite DOI, however it is till used in the DB as the main identifier for the record. Hence, it is not possible to edit it anymore, as the tool prevent substantial changes to potentially authoritative records. Let the administrators know, they can edit it directly via the DB.
+If you accidentally selected `No` and published the record, you will notice a new DOI has been created. This DOI is not a valid Datacite DOI, however it is still used in the DB as the main identifier for the record. Hence, it is not possible to edit it anymore, as the tool prevents substantial changes to potentially authoritative records. Let the administrators know, they can edit it directly via the DB.
 <br><br>
 
 **Resource Type**
@@ -47,7 +47,7 @@ This indicates what kind of resource is described by the record. This is one the
 * Web service
 For each one of them there are a few sub-categories like `Dataset-model output`<br>
 Try to choose the most relevant one, or `Other` as the last resource.<br>
-For full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
+For a full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
 <br>
 
 **Title**
