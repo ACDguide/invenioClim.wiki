@@ -222,7 +222,7 @@ Related works is also optional but highly recommended field. You should add here
 * `identifier` is the actual link;
 * `scheme` is the link type (i.e., doi, url);
 * `resource_type` indicates the kind of the linked resource, it uses and extended version of the `resource_type` vocabulary used for the record itself. See the original [Datacite metadata schema v4.4, pg 48](https://schema.datacite.org/meta/kernel-4.4/doc/DataCite-MetadataKernel_v4.4.pdf) for a full list of terms. <br>
-It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0) plus a generic term `IsRelatedTo` to use if nothing else is usitable. The table below also lists the appropriate usage for common relationships.<br>
+It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0) plus a generic term `IsRelatedTo` to use if nothing else is suitable. The table below also lists the appropriate usage for common relationships.<br>
 The terms should be interpreted with the described resource as the subject, so for example using `IsCitedBy` and linking a published paper implies that the paper cites the described resource.
 
 
@@ -260,7 +260,7 @@ You can `preview` the record page before going ahead and publish, NB some featur
 <br><br>
 
 **Publish**
-When you are ready simply click on the `publish` button shown above, you will be asked to confirm. As once a record is published there are some fields that cannot anymore be changed without producing a new version, it is important to make sure the following fields are correct:
-* DOI - double check you selected the doi existing option and that doi is correct!
+When you are ready, ensuring you have clicked `Save draft`, simply click on the `Publish` button shown above, you will be asked to confirm. As once a record is published there are some fields that cannot anymore be changed without producing a new version, it is important to make sure the following fields are correct:
+* DOI - double check you selected the DOI existing option and that DOI is correct!
 * Files - if you have files you want to add do it now, once you publish you cannot add/remove files without creating a new version!
 * Title - this can be changed without consequences but it might create confusion to users.
