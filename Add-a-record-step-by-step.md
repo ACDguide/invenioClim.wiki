@@ -176,6 +176,8 @@ If you want to add a new term the correct procedure is to open an issue, so this
 There different kind of dates, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
 Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
 Above it is shown an example on how to add ` temporal coverage`, this indicates the temporal range for a dataset record and should be added for all datasets. If a dataset have two separate temporal ranges, use their union.
+Try to add a temporal coverage for all data records if possible.<br>
+**NB** dates is not a required field, you can remove the date box appearing by default if there is no date you want to add.
 <br><br>
 
 **Version**
