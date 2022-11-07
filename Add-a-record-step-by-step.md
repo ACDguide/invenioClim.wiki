@@ -92,7 +92,7 @@ Also, if there are several authors use the `ContactPerson` role for the main con
 As creators are used to build the citation add only the official authors in the correct order (creators rows can be swapped around).<br>
 For other contributors use the contributor entry further down the form.
 <br><br>
-
+<br>
 **Description**
 <br>
 <img width="700" alt="Description text box" src="https://user-images.githubusercontent.com/4155949/185517063-cfa37e4d-d9d5-4500-8e54-9672f5743ff1.png">
@@ -122,6 +122,7 @@ For example, as shown on the left, often data providers request data users to al
 Other types of additional description are also available, use them wherever you want to make some information more visible.
 <br><br>
 
+<br>
 **License**
 <br>
 <img width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
@@ -136,8 +137,10 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
 
+<br>
 <img width="1000" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
 
+<br>
 **Contributors**
 <br>
 <img align="left" width="370" alt="Contributors" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
@@ -145,7 +148,7 @@ The custom license form includes a `title`, a ` description` for the license tex
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br><br>
 
-
+<br>
 **Dates**
 <br>
 <img width="900" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
@@ -159,18 +162,14 @@ We recommend for all datasets to add `from_date` and `to_date` whenever possible
 **Version**
 <br>
 <img align="left"  width="400" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
-<br>
-
-This should indicate the version of the object you are describing in the record, not of the record itself.<br>
+<br>This should indicate the version of the object you are describing in the record, not of the record itself.<br>
 While `version` is an optional field you should always add where available as it will be used to form the citation field when present.
 <br><br>
 
 **Publisher**
 <br>
 <img align="left" width="400" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
-<br>
-
-This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
+<br>This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
 <img width="1000" alt="Keywords" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
@@ -183,17 +182,13 @@ We created 5 custom fields to label our records:
 * Variable realm
 * Files format
 
-each custom field has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
-
-<img align="left" width="450" alt="Custom fields" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">
+<img align="left" width="450" alt="Custom fields" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">Each custom field has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
 The available terms can be selected from a dropdown menu or you can start typing in the box to subset them, as shown below.<br clear="left"/><br>
 
 **Subjects**
 <br>
 <img align="left" width="500" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
-<br><br>
-
-As shown above subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br>
+<br>As shown on the left subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br>
 
 <br>
 <img align="left" width="420" alt="Subject term selection" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available.
@@ -208,13 +203,12 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 If you want to add a new term, the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
 
-wrt 
+ 
 <img width="1000" alt="Related works banner" src="https://user-images.githubusercontent.com/4155949/200433056-48a48856-74a0-4607-bc15-55c0875487ba.png">
 
-<br>
 <img width="700" alt="Related works section" src="https://user-images.githubusercontent.com/4155949/200435074-aee9cc8d-89e8-4eec-97f6-979fa7ef1b0c.png">
 <br>
-
+<br>
 Related works is an optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
 * `identifier` is the actual link;
 * `scheme
