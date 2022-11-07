@@ -138,9 +138,9 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
 
-<br><br>
+<br><br><br>
 <img width="1000" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
-<br><br>
+<br>
 
 **Contributors**
 <br>
@@ -188,7 +188,7 @@ The available terms can be selected from a dropdown menu or you can start typing
 
 **Subjects**
 <br>
-<img align="left" width="500" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
+<img align="left" width="400" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br>As shown on the left subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br>
 
 <br>
