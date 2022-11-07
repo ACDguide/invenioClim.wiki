@@ -32,7 +32,6 @@ Also keep in mind that once you publish a record you need to create a new versio
 <img width="908" alt="DOI" src="https://user-images.githubusercontent.com/4155949/200425857-68a1ef17-67c1-4ad2-b366-84adec267f1f.png">
 <br>
 
-
 As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
 If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.<br>
 If the DOI is a pre-existing (i.e., if you selected “yes”) it can always be updated even for a  published record.<br>
@@ -142,7 +141,7 @@ The custom license form includes a `title`, a ` description` for the license tex
 
 **Contributors**
 <br>
-<img width="370" alt="Screen Shot 2022-11-08 at 9 11 29 am" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
+<img width="370" alt="Contributors" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
 <br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
@@ -151,7 +150,7 @@ As for creators but this time the role is compulsory, for an explanation of role
 
 **Dates**
 <br>
-<img width="902" alt="Screen Shot 2022-11-08 at 8 16 55 am" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
+<img width="902" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
 <br>
 There are different kind of dates available, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
 Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
@@ -176,7 +175,7 @@ While `version` is an optional field you should always add where available as it
 This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
-<img width="881" alt="Screen Shot 2022-11-08 at 8 55 07 am" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
+<img width="881" alt="Keywords" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
 
 Keywords are important as they are used to query the records, so you should aim to add as many as possible but also to make sure they are descriptive of the record, if none of the available tags are suitable they're better left out.<br>
 We created 5 custom fields to label our records:
@@ -188,7 +187,7 @@ We created 5 custom fields to label our records:
 
 each custom filed has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
 
-<img align="left" width="500" alt="Screen Shot 2022-11-08 at 9 11 59 am" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">
+<img align="left" width="500" alt="Custom fields" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">
 The available terms can be selected from a dropdown menu or you can start typing in the box to subset them, as shown below.<br clear="left"/><br>
 
 **Subjects**
@@ -196,13 +195,11 @@ The available terms can be selected from a dropdown menu or you can start typing
 <img width="700" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br><br>
 
-
-
-As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
+As shown above subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br>
 
 <br>
 <img align="left" width="420" alt="Subject term selection" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available.
-Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown below.
+Once you selected a theme, you can choose from its terms by starting typing in the search box, as shown on the left.
 <br clear="left"/><br>
 
 ```diff
@@ -211,11 +208,6 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 ```
 
 If you want to add a new term the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
-<br><br>
-
-**Languages**
-<br>
-<img align="left" width="400" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">Languages simply refers to the language the record is written in, only option is `English`.
 <br><br>
 
 
