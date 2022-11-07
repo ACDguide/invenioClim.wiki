@@ -113,7 +113,7 @@ Generally make sure that by reading this a user can get a good idea of what the 
 <br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
-An example of location: for data at NCI project and possibly path on the local server. If data is available online the url. <br>
+The `location` is the path for the data on a local server, for example if the data is at NCI, you can list the url to access the project, and the path. If data is available online the url. <br>
 Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.<br>
 For example, as shown below, often data providers request data users to also cite a paper related to the data:<br>
 <img width="600" alt="Screen Shot 2022-08-26 at 3 34 42 pm" src="https://user-images.githubusercontent.com/4155949/186829542-5dd1d223-5a7f-40c2-8951-164958961929.png">
@@ -143,6 +143,33 @@ The custom license form includes a `title`, a ` description` for the license tex
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br><br>
 
+**Dates**
+<br>
+<img width="700" alt="Dates field" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
+<br>
+There are different kind of dates available, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
+Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
+We recommend for all datasets to add `from_date` and `to_date` whenever possible. Above it is shown an example on how to add them. If a dataset covers two separate temporal ranges, use their union to determine from/to dates.
+**NB** dates is not a required field, you can remove the date box appearing by default if there is no date you want to add.
+<br><br>
+
+**Version**
+<br>
+<img width="700" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
+<br>
+
+This should indicate the version of the object you are describing in the record, not of the record itself.<br>
+While `version` is an optional field you should always add where available as it will be used to form the citation field when present.
+<br><br>
+
+**Publisher**
+<br>
+<img width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
+<br>
+
+This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
+<br><br>
+
 **Subjects**
 <br>
 <img width="700" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
@@ -169,33 +196,6 @@ If you want to add a new term the correct procedure is to open an issue, so this
 <img align="left" width="400" alt="Languages field" src="https://user-images.githubusercontent.com/4155949/185516327-92a1d55c-ddd6-4c8a-97c4-a65ce244bc94.png">Languages simply refers to the language the record is written in, only option is `English`.
 <br><br>
 
-**Dates**
-<br>
-<img width="700" alt="Dates field" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
-<br>
-There different kind of dates, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
-Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
-Above it is shown an example on how to add ` temporal coverage`, this indicates the temporal range for a dataset record and should be added for all datasets. If a dataset have two separate temporal ranges, use their union.
-Try to add a temporal coverage for all data records if possible.<br>
-**NB** dates is not a required field, you can remove the date box appearing by default if there is no date you want to add.
-<br><br>
-
-**Version**
-<br>
-<img width="700" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
-<br>
-
-This should indicate the version of the object you are describing in the record, not of the record itself.<br>
-While `version` is an optional field you should always add where available as it will be used to form the citation field when present.
-<br><br>
-
-**Publisher**
-<br>
-<img width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
-<br>
-
-This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
-<br><br>
 
 **Alternate identifiers**
 <br>
