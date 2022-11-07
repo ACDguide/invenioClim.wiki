@@ -3,13 +3,13 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 <br>
 
 <br>
-<img align="left" width="800" alt="Login box" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
+<img width="800" alt="Login box" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
 <br>
 
 <br>
 
 <br>
-<img align="left" width="850" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
+<img width="850" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
 <br>
 
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.<br>
@@ -24,11 +24,11 @@ Do not upload any data, we only add metadata to the records, never the actual da
 Also keep in mind that once you publish a record you need to create a new version to upload/remove files (see below Creating new version)
 <br>
 
-<img align="left" width="1000" alt="Basic information" src="https://user-images.githubusercontent.com/4155949/200417944-05ad4f92-1498-404b-a440-76c9382b5873.png">
+<img width="1000" alt="Basic information" src="https://user-images.githubusercontent.com/4155949/200417944-05ad4f92-1498-404b-a440-76c9382b5873.png">
 
 **DOI**
 <br>
-<img align="left" width="908" alt="DOI" src="https://user-images.githubusercontent.com/4155949/200425857-68a1ef17-67c1-4ad2-b366-84adec267f1f.png">
+<img width="908" alt="DOI" src="https://user-images.githubusercontent.com/4155949/200425857-68a1ef17-67c1-4ad2-b366-84adec267f1f.png">
 <br>
 
 As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
@@ -39,7 +39,7 @@ If you accidentally selected `No` and published the record, you will notice a ne
 
 **Resource Type**
 <br>
-<img align="left" width="700" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
+<img width="700" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
 <br>
 
 This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:<br>
@@ -53,7 +53,7 @@ For a full list and some explanation of the terms see our [Vocabularies Schema](
 
 **Title**
 <br>
-<img align="left" width="700" alt="Title field" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
+<img align="left" width="500" alt="Title field" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
 <br>
 
 The resource title, use the original/official title as much as possible, as this will be used to generate citations automatically. Clearly this is not as important if the resource is not published.<br>
@@ -63,7 +63,7 @@ If an acronym or alternative title  is commonly used to refer to the resource us
 
 **Publication date**
  <br>
-<img align="left" width="700" alt="Publication date field" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
+<img align="left" width="400" alt="Publication date field" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
 <br>
 
 As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.<br>
@@ -159,7 +159,7 @@ We recommend for all datasets to add `from_date` and `to_date` whenever possible
 
 **Version**
 <br>
-<img align="left"  width="700" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
+<img align="left"  width="400" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
 <br>
 
 This should indicate the version of the object you are describing in the record, not of the record itself.<br>
@@ -168,13 +168,13 @@ While `version` is an optional field you should always add where available as it
 
 **Publisher**
 <br>
-<img align="left" width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
+<img align="left" width="400" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
 <br>
 
 This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
-<img align="left" width="1000" alt="Keywords" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
+<img width="1000" alt="Keywords" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
 
 Keywords are important as they are used to query the records, so you should aim to add as many as possible but also to make sure they are descriptive of the record, if none of the available tags are suitable they're better left out.<br>
 We created 5 custom fields to label our records:
@@ -191,7 +191,7 @@ The available terms can be selected from a dropdown menu or you can start typing
 
 **Subjects**
 <br>
-<img width="700" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
+<img align="left" width="500" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br><br>
 
 As shown above subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br>
@@ -210,10 +210,10 @@ If you want to add a new term, the correct procedure is to open an issue, so thi
 <br><br>
 
 wrt 
-<img align="left" width="1000" alt="Related works banner" src="https://user-images.githubusercontent.com/4155949/200433056-48a48856-74a0-4607-bc15-55c0875487ba.png">
+<img width="1000" alt="Related works banner" src="https://user-images.githubusercontent.com/4155949/200433056-48a48856-74a0-4607-bc15-55c0875487ba.png">
 
 <br>
-<img align="left" width="700" alt="Related works section" src="https://user-images.githubusercontent.com/4155949/200435074-aee9cc8d-89e8-4eec-97f6-979fa7ef1b0c.png">
+<img width="700" alt="Related works section" src="https://user-images.githubusercontent.com/4155949/200435074-aee9cc8d-89e8-4eec-97f6-979fa7ef1b0c.png">
 <br>
 
 Related works is an optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
@@ -247,12 +247,12 @@ indicating that what information is required if you add a related<br>
 work record. Just close the tab if you don't want to add one.
 ```
 <br>
-<img align="left" width="1000" alt="Alternate identifier banner" src="https://user-images.githubusercontent.com/4155949/200432876-e523a4b3-fd53-4ac9-a0ea-0ed94440e812.png">
+<img width="1000" alt="Alternate identifier banner" src="https://user-images.githubusercontent.com/4155949/200432876-e523a4b3-fd53-4ac9-a0ea-0ed94440e812.png">
 <br>
 
 **Alternate identifiers**
 <br>
-<img align="left" width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
+<img width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/200435689-b43ebaf1-4372-4480-9835-7d1cfdf6b73b.png">
 <br>
 
 Alternate identifiers are also optional, but should be used for other identifiers of the resource described in the record. This could be useful for resources that have been published with an identifier different from a doi, i.e., with a handle.<br>
@@ -263,6 +263,7 @@ Another possible use is for unpublished resources if you want to highlight their
 <br>
 <img align="left" width="200" alt="Visibility box" src="https://user-images.githubusercontent.com/4155949/185531730-a4e5821d-2b16-452d-88d3-52c1c4dd6dfc.png"> By default visibility is public and there is no embargo on the records. As we can use communities to impose a kind of embargo until the record is ready to be shared. There shouldn't be any need to change any of these settings.
 <br clear="left"/> 
+
 <br>
 
 **Saving**
