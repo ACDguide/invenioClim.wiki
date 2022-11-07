@@ -211,23 +211,8 @@ If you want to add a new term the correct procedure is to open an issue, so this
 <br><br>
 
 
-**Alternate identifiers**
+<img width="919" alt="Related works banner" src="https://user-images.githubusercontent.com/4155949/200432876-e523a4b3-fd53-4ac9-a0ea-0ed94440e812.png">
 <br>
-<img width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
-<br>
-
-
-```warning
-At a first look this and the next field might appear as required<br>
-(i.e., with a red `*`), but they are optional fields. The `*` are<br>
-indicating that what information is required if you add an alternate<br>
-identifier. Just close the tab if you don't want to add one.
-```
-<br>
-
-Alternate identifiers should be used for other identifiers of the resource described in the record. This could be useful for resources that have been published with an identifier different from a doi, i.e., with a handle.<br>
-Another possible use is for unpublished resources if you want to highlight their more authoritative source.
-<br><br>
 
 **Related works**
 <br>
@@ -236,7 +221,9 @@ Another possible use is for unpublished resources if you want to highlight their
 
 Related works is also optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
 * `identifier` is the actual link;
-* `scheme` is the link type (i.e., doi, url);
+* `scheme
+
+` is the link type (i.e., doi, url);
 * `resource_type` indicates the kind of the linked resource, it uses and extended version of the `resource_type` vocabulary used for the record itself. See the original [Datacite metadata schema v4.4, pg 48](https://schema.datacite.org/meta/kernel-4.4/doc/DataCite-MetadataKernel_v4.4.pdf) for a full list of terms. <br>
 It is really important to avoid confusion to clarify the relationship with the described resource as clearly as possible. We use the `Relation` terms defined by [Datacite](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=0) plus a generic term `IsRelatedTo` to use if nothing else is suitable. The table below also lists the appropriate usage for common relationships.<br>
 The terms should be interpreted with the described resource as the subject, so for example using `IsCitedBy` and linking a published paper implies that the paper cites the described resource.
@@ -254,6 +241,25 @@ The terms should be interpreted with the described resource as the subject, so f
 | a dataset/code that is superceeded by the resource | `Obsoletes` |
 | a paper or web page describing the resource | `IsDescribedBy` |
 
+<br><br>
+
+```warning
+At a first look this and the next field might appear as required<br>
+(i.e., with a red `*`), but they are optional fields. The `*` are<br>
+indicating that what information is required if you add a related<br>
+work record. Just close the tab if you don't want to add one.
+```
+<br>
+
+<img width="916" alt="Alternate identifiers banner" src="https://user-images.githubusercontent.com/4155949/200433056-48a48856-74a0-4607-bc15-55c0875487ba.png">
+
+**Alternate identifiers**
+<br>
+<img width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
+<br>
+
+Alternate identifiers are also optional, but should be used for other identifiers of the resource described in the record. This could be useful for resources that have been published with an identifier different from a doi, i.e., with a handle.<br>
+Another possible use is for unpublished resources if you want to highlight their more authoritative source.
 <br><br>
 
 **Visibility**
