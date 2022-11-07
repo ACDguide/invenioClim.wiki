@@ -145,11 +145,11 @@ As for creators but this time the role is compulsory, for an explanation of role
 
 **Dates**
 <br>
-<img width="700" alt="Dates field" src="https://user-images.githubusercontent.com/4155949/185516380-c45a6cd1-e196-4c87-828d-d29807f2ebc3.png">
+<img width="902" alt="Screen Shot 2022-11-08 at 8 16 55 am" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
 <br>
 There are different kind of dates available, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
 Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
-We recommend for all datasets to add `from_date` and `to_date` whenever possible. Above it is shown an example on how to add them. If a dataset covers two separate temporal ranges, use their union to determine from/to dates.
+We recommend for all datasets to add `from_date` and `to_date` whenever possible. Above it is shown an example on how to add them. If a dataset covers two separate temporal ranges, use their union to determine from/to dates.<br>
 **NB** dates is not a required field, you can remove the date box appearing by default if there is no date you want to add.
 <br><br>
 
