@@ -188,8 +188,7 @@ The available terms can be selected from a dropdown menu or you can start typing
 
 **Subjects**
 <br>
-<img align="left" width="400" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
-<br>As shown on the left subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br>
+<img align="left" width="400" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">As shown on the left subjects are divided in theme each with its own controlled vocabulary (link in keywords section). Currently we only have one theme a subset of the [ANZSRC Field Of Research 2020 codes](https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc/latest-release)<br><br>
 
 <br>
 <img align="left" width="420" alt="Subject term selection" src="https://user-images.githubusercontent.com/4155949/185516400-0be7b9d7-0989-45ac-acc3-13079361e264.png">You can select a theme to limit the terms choices, or choose to select from all the themes available.
