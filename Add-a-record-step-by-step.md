@@ -172,12 +172,26 @@ While `version` is an optional field you should always add where available as it
 This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
+<img width="881" alt="Screen Shot 2022-11-08 at 8 55 07 am" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
+
+Keywords are important as they are used to query the records, so you should aim to add as many as possible but also to make sure they are descriptive of the record, if none of the available tags are suitable they're better left out.<br>
+We created 5 custom fields to label our records:
+* Geospatial resolution
+* Frequency
+* Region
+* Variable realm
+* Files format
+
+each custom filed has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
+The available terms can be selected from a dropdown menu or you can start typing in the box to subset them, as shown below.
+<br clear="left"/><br>
+
 **Subjects**
 <br>
 <img width="700" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br><br>
 
-Subjects are important as they are used to subset the records, so you should aim to add as many as possible but also to make sure they are correctly describing the record.<br>
+
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
 
 <br>
