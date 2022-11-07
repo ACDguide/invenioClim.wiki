@@ -138,13 +138,16 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
 
+<img width="920" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
+
 **Contributors**
 <br>
-<img width="700" alt="Contributors section" src="https://user-images.githubusercontent.com/4155949/185517211-0e203536-f05b-4620-a8d9-8cb6cc03d4d9.png">
+<img width="370" alt="Screen Shot 2022-11-08 at 9 11 29 am" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
 <br>
 
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br><br>
+
 
 **Dates**
 <br>
@@ -184,13 +187,15 @@ We created 5 custom fields to label our records:
 * Files format
 
 each custom filed has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
-The available terms can be selected from a dropdown menu or you can start typing in the box to subset them, as shown below.
-<br clear="left"/><br>
+
+<img align="left" width="500" alt="Screen Shot 2022-11-08 at 9 11 59 am" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">
+The available terms can be selected from a dropdown menu or you can start typing in the box to subset them, as shown below.<br clear="left"/><br>
 
 **Subjects**
 <br>
 <img width="700" alt="Subject theme selection" src="https://user-images.githubusercontent.com/4155949/185516409-86ac9a65-f730-4e84-ad17-804773319706.png">
 <br><br>
+
 
 
 As shown above subjects are divided in themes, each theme has its own [controlled vocabulary]().<br>
