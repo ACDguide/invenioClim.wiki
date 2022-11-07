@@ -93,6 +93,7 @@ As creators are used to build the citation add only the official authors in the 
 For other contributors use the contributor entry further down the form.
 <br><br>
 <br>
+
 **Description**
 <br>
 <img width="700" alt="Description text box" src="https://user-images.githubusercontent.com/4155949/185517063-cfa37e4d-d9d5-4500-8e54-9672f5743ff1.png">
@@ -121,8 +122,8 @@ Use the `access` description when there is a preferred citation, acknowledgement
 For example, as shown on the left, often data providers request data users to also cite a paper related to the data:<br>
 Other types of additional description are also available, use them wherever you want to make some information more visible.
 <br><br>
-
 <br>
+
 **License**
 <br>
 <img width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
@@ -137,18 +138,18 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
 
-<br>
+<br><br>
 <img width="1000" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
+<br><br>
 
-<br>
 **Contributors**
 <br>
 <img align="left" width="370" alt="Contributors" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
 <br>
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br><br>
-
 <br>
+
 **Dates**
 <br>
 <img width="900" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
@@ -231,7 +232,7 @@ The terms should be interpreted with the described resource as the subject, so f
 | a dataset/code that is superceeded by the resource | `Obsoletes` |
 | a paper or web page describing the resource | `IsDescribedBy` |
 
-<br><br>
+<br>
 
 ```warning
 At a first look this and the next two fields might appear as required<br>
