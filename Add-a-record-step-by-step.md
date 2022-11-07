@@ -29,8 +29,9 @@ Also keep in mind that once you publish a record you need to create a new versio
 
 **DOI**
 <br>
-<img width="800" alt="DOI section" src="https://user-images.githubusercontent.com/4155949/182761850-1fc55906-7882-4a3f-9fc6-2cc2debc404f.png">
+<img width="908" alt="DOI" src="https://user-images.githubusercontent.com/4155949/200425857-68a1ef17-67c1-4ad2-b366-84adec267f1f.png">
 <br>
+
 
 As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
 If the data has never been published use a fake doi, as long as you start the doi with the prefix:  10.1234567/<whatever-you-want-here> it will be detected as a fake by the tool and not displayed in citations etc.<br>
