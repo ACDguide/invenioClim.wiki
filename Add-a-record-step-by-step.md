@@ -3,14 +3,13 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 <br>
 
 <br>
-<img width="800" alt="Login box" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
+<img align="left" width="800" alt="Login box" src="https://user-images.githubusercontent.com/4155949/182763683-386f9d28-3432-4d4b-afca-43ccbe59736d.png">
 <br>
 
 <br>
 
-**Files**
 <br>
-<img width="891" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
+<img align="left" width="850" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
 <br>
 
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.<br>
@@ -25,11 +24,11 @@ Do not upload any data, we only add metadata to the records, never the actual da
 Also keep in mind that once you publish a record you need to create a new version to upload/remove files (see below Creating new version)
 <br>
 
-<img width="896" alt="Basic information" src="https://user-images.githubusercontent.com/4155949/200417944-05ad4f92-1498-404b-a440-76c9382b5873.png">
+<img align="left" width="1000" alt="Basic information" src="https://user-images.githubusercontent.com/4155949/200417944-05ad4f92-1498-404b-a440-76c9382b5873.png">
 
 **DOI**
 <br>
-<img width="908" alt="DOI" src="https://user-images.githubusercontent.com/4155949/200425857-68a1ef17-67c1-4ad2-b366-84adec267f1f.png">
+<img align="left" width="908" alt="DOI" src="https://user-images.githubusercontent.com/4155949/200425857-68a1ef17-67c1-4ad2-b366-84adec267f1f.png">
 <br>
 
 As we are always listing existing data <ins>you should always select `Yes`</ins>.<br>
@@ -40,7 +39,7 @@ If you accidentally selected `No` and published the record, you will notice a ne
 
 **Resource Type**
 <br>
-<img width="700" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
+<img align="left" width="700" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
 <br>
 
 This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:<br>
@@ -54,7 +53,7 @@ For a full list and some explanation of the terms see our [Vocabularies Schema](
 
 **Title**
 <br>
-<img width="700" alt="Title field" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
+<img align="left" width="700" alt="Title field" src="https://user-images.githubusercontent.com/4155949/182763163-e4deb359-96f4-4dac-84e8-8a8e43629648.png">
 <br>
 
 The resource title, use the original/official title as much as possible, as this will be used to generate citations automatically. Clearly this is not as important if the resource is not published.<br>
@@ -64,7 +63,7 @@ If an acronym or alternative title  is commonly used to refer to the resource us
 
 **Publication date**
  <br>
-<img width="700" alt="Publication date field" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
+<img align="left" width="700" alt="Publication date field" src="https://user-images.githubusercontent.com/4155949/182763227-ebc47ab5-7c10-47ba-9f9f-ecd1aa49455f.png">
 <br>
 
 As for the title this is used to generate citations so it needs to be accurate (at least the year) if the record is published.<br>
@@ -75,13 +74,13 @@ For any date format is `YYYY-MM-DD` where both month and day can be omitted. If 
 
 **Creators**
 <br>
-<img width="300" alt="Creators section" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
+<img align="left" width="300" alt="Creators section" src="https://user-images.githubusercontent.com/4155949/182764192-6ef968be-e776-4a88-b7c6-547c10272cc9.png">
 <br>
 
 Clicking on the `add creator` will open the `Add creator` form
 
 <br>
-<img width="600" alt="Add creator form" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
+<img align="left" width="600" alt="Add creator form" src="https://user-images.githubusercontent.com/4155949/182764107-b9b5df6f-1783-4fcf-9449-0fea0bc4b2ae.png">
 <br>
 <br>
 All names added here will be considered authors, they can be both a person and/or an institution. At least one name needs to be provided.<br>
@@ -111,7 +110,7 @@ Generally make sure that by reading this a user can get a good idea of what the 
 
 **Additional descriptions**
 <br>
-<img width="700" alt="Additional description text box" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
+<img align="left" width="700" alt="Additional description text box" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
 <br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
@@ -125,19 +124,19 @@ Other types of additional description are also available, use them wherever you 
 
 **License**
 <br>
-<img width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+<img align="left"  width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
 <br>
 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
 
 <br>
-<img width="500" alt="Custom license box" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
+<img align="left"  width="500" alt="Custom license box" src="https://user-images.githubusercontent.com/4155949/182767106-6b0af5e5-3547-401d-9675-1c37965f573c.png">
 <br><br>
 
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
 
-<img width="920" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
+<img align="left" width="1000" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
 
 **Contributors**
 <br>
@@ -150,7 +149,7 @@ As for creators but this time the role is compulsory, for an explanation of role
 
 **Dates**
 <br>
-<img width="902" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
+<img align="left"  width="900" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
 <br>
 There are different kind of dates available, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
 Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
@@ -160,7 +159,7 @@ We recommend for all datasets to add `from_date` and `to_date` whenever possible
 
 **Version**
 <br>
-<img width="700" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
+<img align="left"  width="700" alt="Version field" src="https://user-images.githubusercontent.com/4155949/185519220-204f3687-3187-49d8-bd24-b11ee43ba56c.png">
 <br>
 
 This should indicate the version of the object you are describing in the record, not of the record itself.<br>
@@ -169,13 +168,13 @@ While `version` is an optional field you should always add where available as it
 
 **Publisher**
 <br>
-<img width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
+<img align="left" width="700" alt="Publisher field" src="https://user-images.githubusercontent.com/4155949/185519052-fae18448-60db-46ed-b64d-e3d88eff4e6a.png">
 <br>
 
 This is a required field as it is used to create the citation field, by default it will have a `Not available` value, which is ok for records that do not have a DOI. If adding a properly published record put here the organisation that minted the DOI, e.g. Zenodo, in a form which is suitable for a citation.
 <br><br>
 
-<img width="881" alt="Keywords" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
+<img align="left" width="1000" alt="Keywords" src="https://user-images.githubusercontent.com/4155949/200423630-057ab795-14ea-4e89-ae88-a2894297c74e.png">
 
 Keywords are important as they are used to query the records, so you should aim to add as many as possible but also to make sure they are descriptive of the record, if none of the available tags are suitable they're better left out.<br>
 We created 5 custom fields to label our records:
@@ -207,19 +206,17 @@ Once you selected a theme, you can choose from its terms by starting typing in t
 - please only choose from available ones!
 ```
 
-If you want to add a new term the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
+If you want to add a new term, the correct procedure is to open an issue, so this can be discussed and eventually the term added to the most appropriate vocabulary.
 <br><br>
 
+wrt 
+<img align="left" width="1000" alt="Related works banner" src="https://user-images.githubusercontent.com/4155949/200433056-48a48856-74a0-4607-bc15-55c0875487ba.png">
 
-<img width="919" alt="Related works banner" src="https://user-images.githubusercontent.com/4155949/200432876-e523a4b3-fd53-4ac9-a0ea-0ed94440e812.png">
+<br>
+<img align="left" width="700" alt="Related works section" src="https://user-images.githubusercontent.com/4155949/200435074-aee9cc8d-89e8-4eec-97f6-979fa7ef1b0c.png">
 <br>
 
-**Related works**
-<br>
-<img width="700" alt="Related works section" src="https://user-images.githubusercontent.com/4155949/185518129-6297f5ff-d58d-43d0-a6ef-08ae05c4822c.png">
-<br>
-
-Related works is also optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
+Related works is an optional but highly recommended field. You should add here any link to related resources. These could be a code repository, a dataset landing page, direct access to original data, documentation relating to the resource etc.<br>
 * `identifier` is the actual link;
 * `scheme
 
@@ -244,18 +241,18 @@ The terms should be interpreted with the described resource as the subject, so f
 <br><br>
 
 ```warning
-At a first look this and the next field might appear as required<br>
+At a first look this and the next two fields might appear as required<br>
 (i.e., with a red `*`), but they are optional fields. The `*` are<br>
 indicating that what information is required if you add a related<br>
 work record. Just close the tab if you don't want to add one.
 ```
 <br>
-
-<img width="916" alt="Alternate identifiers banner" src="https://user-images.githubusercontent.com/4155949/200433056-48a48856-74a0-4607-bc15-55c0875487ba.png">
+<img align="left" width="1000" alt="Alternate identifier banner" src="https://user-images.githubusercontent.com/4155949/200432876-e523a4b3-fd53-4ac9-a0ea-0ed94440e812.png">
+<br>
 
 **Alternate identifiers**
 <br>
-<img width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
+<img align="left" width="700" alt="Alternate identifiers section" src="https://user-images.githubusercontent.com/4155949/185518145-96ea2057-5086-416c-a8dc-cb01cd0c5d36.png">
 <br>
 
 Alternate identifiers are also optional, but should be used for other identifiers of the resource described in the record. This could be useful for resources that have been published with an identifier different from a doi, i.e., with a handle.<br>
@@ -270,7 +267,7 @@ Another possible use is for unpublished resources if you want to highlight their
 
 **Saving**
 <br>
-<img width="250" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png"> The fields that are required for a record to be valid are highlighted by a red `*`.
+<img align="left" width="250" alt="Screen Shot 2022-08-04 at 2 40 21 pm" src="https://user-images.githubusercontent.com/4155949/182764590-0a53ecd9-44f2-4ddf-a53e-5f3078c569de.png"> The fields that are required for a record to be valid are highlighted by a red `*`.
 You can still `save a draft` even if they are not filled, however the tool will print out
 a warning and it will highlight in red all the fields that still need to be filled for the record to be valid.
 <br clear="left"/>
