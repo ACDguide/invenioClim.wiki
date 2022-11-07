@@ -10,7 +10,7 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 
 **Files**
 <br>
-<img width="750" alt="Files section" src="https://user-images.githubusercontent.com/4155949/182760848-44b0b6e6-730f-4cf5-833d-22d3daa42747.png">
+<img width="891" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
 <br>
 
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.<br>
@@ -24,6 +24,8 @@ Before uploading any big ( > 0.5 GB ) file please let the admin know so we can m
 Do not upload any data, we only add metadata to the records, never the actual data!<br> 
 Also keep in mind that once you publish a record you need to create a new version to upload/remove files (see below Creating new version)
 <br>
+
+<img width="896" alt="Basic information" src="https://user-images.githubusercontent.com/4155949/200417944-05ad4f92-1498-404b-a440-76c9382b5873.png">
 
 **DOI**
 <br>
