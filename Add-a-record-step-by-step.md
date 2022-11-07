@@ -110,21 +110,21 @@ Generally make sure that by reading this a user can get a good idea of what the 
 
 **Additional descriptions**
 <br>
-<img align="left" width="700" alt="Additional description text box" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
+<img width="700" alt="Additional description text box" src="https://user-images.githubusercontent.com/4155949/182765534-c4e5a530-f453-4d72-8a60-e461bf8d578d.png">
 <br>
 
 By default we add two `additional descriptions` as a reminder to include any available location of the data and relevant access information. If this is not applicable to your record feel free to remove them.<br>
 The `location` is the path for the data on a local server, for example if the data is at NCI, you can list the url to access the project, and the path. If data is available online the url. <br>
 Use the `access` description when there is a preferred citation, acknowledgement statements, or other special instructions in regard to the data access.<br>
-For example, as shown below, often data providers request data users to also cite a paper related to the data:<br>
-<img width="600" alt="Screen Shot 2022-08-26 at 3 34 42 pm" src="https://user-images.githubusercontent.com/4155949/186829542-5dd1d223-5a7f-40c2-8951-164958961929.png">
+<img align="left"  width="500" alt="Citation example" src="https://user-images.githubusercontent.com/4155949/186829542-5dd1d223-5a7f-40c2-8951-164958961929.png">
 <br>
+For example, as shown on the left, often data providers request data users to also cite a paper related to the data:<br>
 Other types of additional description are also available, use them wherever you want to make some information more visible.
 <br><br>
 
 **License**
 <br>
-<img align="left"  width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
+<img width="700" alt="License section" src="https://user-images.githubusercontent.com/4155949/182766503-540951bc-a95e-4db8-be47-1a097df09c71.png">
 <br>
 
 By default the tool will list a `Creative Commons Attribution 4.0 International` license. If the record has a different license you can remove this and click on `add standard` to browse ready to use licenses or `add custom` if the record has a custom license or one that is not included in the list.
@@ -136,20 +136,19 @@ By default the tool will list a `Creative Commons Attribution 4.0 International`
 The custom license form includes a `title`, a ` description` for the license text, and a `link` if one is available.
 <br><br>
 
-<img align="left" width="1000" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
+<img width="1000" alt="Recommended information" src="https://user-images.githubusercontent.com/4155949/200426168-932d1d08-2e1e-4e03-9ebd-636d18c2c998.png">
 
 **Contributors**
 <br>
-<img width="370" alt="Contributors" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
+<img align="left" width="370" alt="Contributors" src="https://user-images.githubusercontent.com/4155949/200426494-825ef3b2-596d-481e-95bc-f4bdae90cc2e.png">
 <br>
-
 As for creators but this time the role is compulsory, for an explanation of roles meaning see the [Datacite Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=748262747).
 <br><br>
 
 
 **Dates**
 <br>
-<img align="left"  width="900" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
+<img width="900" alt="Dates" src="https://user-images.githubusercontent.com/4155949/200417367-7ec8f65c-be31-4029-ad0b-5cf8f61b1f74.png">
 <br>
 There are different kind of dates available, for a complete list refer to the relevant tab in the [Datacite schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=195001817).<br>
 Format for dates is: `DATE` or `DATE/DATE` where DATE is `YYYY` or `YYYY-MM` or `YYYY-MM-DD`<br>
@@ -184,9 +183,9 @@ We created 5 custom fields to label our records:
 * Variable realm
 * Files format
 
-each custom filed has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
+each custom field has its own [controlled vocabulary](https://github.com/ACDguide/invenioClim/tree/main/app_data/vocabularies).<br>
 
-<img align="left" width="500" alt="Custom fields" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">
+<img align="left" width="450" alt="Custom fields" src="https://user-images.githubusercontent.com/4155949/200426643-d3e87dcc-3aeb-4790-b0a0-2aa50d7db2b8.png">
 The available terms can be selected from a dropdown menu or you can start typing in the box to subset them, as shown below.<br clear="left"/><br>
 
 **Subjects**
