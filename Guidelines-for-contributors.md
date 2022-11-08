@@ -42,4 +42,7 @@ Once a record has been submitted the community members can give feedback via com
 Once a record is accepted it is immediately published.
 While the record will be listed under the community, all record will be publicly visible and available in the main portal listing, too.
 
+The [Adding a record step by step page](https://github.com/ACDguide/invenioClim/wiki/Add-a-record-step-by-step) gives detailed instructions on how fill in the record deposit form.
 
+<br><br>
+[NEXT PAGE](https://github.com/ACDguide/invenioClim/wiki/Communities)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
