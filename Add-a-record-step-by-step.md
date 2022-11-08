@@ -48,10 +48,10 @@ If you accidentally selected `No` and published the record, you will notice a ne
 
 **Resource Type**
 <br>
-<img width="700" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">
+<img align="left" width="500" alt="Resource Type box" src="https://user-images.githubusercontent.com/4155949/182762472-ab1e19bb-6aa7-4464-9462-b12caa3593e3.png">This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. 
 <br>
 
-This indicates what kind of resource is described by the record. This is one the field used to query records. Click on the side arrow to display them and scroll up and down to select one. The main categories are:<br>
+The main categories are:<br>
 * Dataset
 * Software
 * Web service
