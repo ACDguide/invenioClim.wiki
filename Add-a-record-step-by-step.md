@@ -7,12 +7,13 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 <br><br>
 
 **Add ACDG community**
-<img align="left" width="400" alt="Select community" src="https://user-images.githubusercontent.com/4155949/200458161-8a675e05-5531-4a2a-b18e-aa9daa26af91.png"> As detailed in the [Communities page](https://github.com/ACDguide/invenioClim/wiki/Communities), all record should be submitted to the ACDG community for review. Clicking on the `select community` button will show you all available communities.
+<img align="left" width="300" alt="Select community" src="https://user-images.githubusercontent.com/4155949/200458161-8a675e05-5531-4a2a-b18e-aa9daa26af91.png"> As detailed in the [Communities page](https://github.com/ACDguide/invenioClim/wiki/Communities), all record should be submitted to the ACDG community for review. Clicking on the `select community` button will show you all available communities.
 <br><br> 
  
 <img align="left" width="450" alt="Select community panel" src="https://user-images.githubusercontent.com/4155949/200459004-c80f4193-81ed-44a8-9fed-92c7c3c8ef0a.png"> Select only `ACDG` , if you want the record to be also part of a different community please notify us, as currently only one community can be selected from the web interface.
-<br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br>
 
+<br>
 <img align="left" width="500" alt="Community selected" src="https://user-images.githubusercontent.com/4155949/200459233-c7ba2f81-0832-479b-91fb-4fe1fad274e4.png"> This shows the community you selected, and the button to change/remove it, if you selected the wrong one.
 <br><br>
 
