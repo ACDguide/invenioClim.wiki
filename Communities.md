@@ -26,3 +26,14 @@ We are planning to use this functionality, once fully available to allow the cre
 
 <br><br>
 [NEXT PAGE](https://github.com/ACDguide/invenioClim/wiki/Add-a-record-step-by-step)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
+
+
+
+
+
+![Screen Shot 2022-11-08 at 12 40 06 pm](https://user-images.githubusercontent.com/4155949/200453990-9185fa4b-5944-4cfa-bfce-7e6cc414106c.png)
+
+
+
+![Screen Shot 2022-11-08 at 12 40 40 pm](https://user-images.githubusercontent.com/4155949/200453977-957eb2bd-5d08-4231-a2e0-2e6a8e041943.png)
+![Screen Shot 2022-11-08 at 12 39 28 pm](https://user-images.githubusercontent.com/4155949/200454012-fb65076a-2e8e-4211-a388-62e2d962adc2.png)
