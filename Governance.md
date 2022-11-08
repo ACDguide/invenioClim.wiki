@@ -28,3 +28,5 @@ Training and support materials in the use of climate data
 **Disclaimer**
 We do our best to provide accurate information but do not assume responsibility for completeness or currency of the records, as they are contributed by community members. Where possible, metadata should be harvested from existing catalogue entries where the data is physically hosted or published. This resource is provided only as a means to assist in locating data. Authoritative data usage and citation information is provided by each data portal and it is the user’s responsibility to ensure they are using data and/or software in compliance with the license or terms of use for each product.
 
+<br><br>
+[NEXT PAGE](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-users)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
