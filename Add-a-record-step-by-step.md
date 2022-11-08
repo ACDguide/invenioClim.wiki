@@ -58,7 +58,7 @@ If you accidentally selected `No` and published the record, you will notice a ne
 <br>
 For each one of them there are a few sub-categories like `Dataset-model output`<br>
 Try to choose the most relevant one, or `Other` as the last resource.<br>
-For a full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847)
+For a full list and some explanation of the terms see our [Vocabularies Schema](https://docs.google.com/spreadsheets/d/1EwskocPDq_UI44vTBw12_i5zqKTszCvzdJFcgAjN7mw/edit#gid=415843847) 
 <br><br>
 
 **Title**
