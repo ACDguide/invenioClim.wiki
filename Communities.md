@@ -17,7 +17,7 @@ To submit a record for review:
 A new panel will appear with a few options to select, which determine the level of permission given to the community reviewers. We suggest to tick both options, so the reviewers can potentially apply corrections themselves. If you want more control you can leave them out, however, this might mean that you will be responsible for all the edits needed to complete the record.<br>
 There is also an option to add a comment for the reviewers, it is useful to point out what might need improvement.
 
-![Submit panel](https://user-images.githubusercontent.com/4155949/200453990-9185fa4b-5944-4cfa-bfce-7e6cc414106c.png)
+<img width="600" alt="Submit panel" src="https://user-images.githubusercontent.com/4155949/200453990-9185fa4b-5944-4cfa-bfce-7e6cc414106c.png">
 <br>
 
 Once the submission is confirmed you have two tabs, both shown below:
