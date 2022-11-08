@@ -18,7 +18,7 @@ Login and then start a new upload by clicking on the `+` sign next to your name 
 <br><br>
 
 <br>
-<img width="850" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
+<img width="700" alt="Files selection" src="https://user-images.githubusercontent.com/4155949/200418343-4b75179d-56b9-4cb1-9089-07a6ddc35850.png">
 <br>
 
 If you have a file related to the record you want to upload, you can do it at the top of the form, if not click the `metadata-only` option.<br>
