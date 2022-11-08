@@ -8,4 +8,5 @@ This is a community based project managed by the ACDG `Single Access` working gr
 * [User guidelines](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-users) - how to use the portal
    * [Search](https://github.com/ACDguide/invenioClim/wiki/How-to-query-the-portal) - how to query datasets
 * [Contributors guidelines](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-contributors) - details how can other members of the Australian climate community contribute to the portal and/or provide feedback
+    * [Communities](https://github.com/ACDguide/invenioClim/wiki/Communities)
     * [Adding records](https://github.com/ACDguide/invenioClim/wiki/Add-a-record-step-by-step)
