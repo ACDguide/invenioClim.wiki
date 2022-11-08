@@ -277,3 +277,7 @@ When you are ready, ensuring you have clicked `Save draft`, simply click on the 
 * DOI - double check you selected the DOI existing option and that DOI is correct!
 * Files - if you have files you want to add do it now, once you publish you cannot add/remove files without creating a new version!
 * Title - this can be changed without consequences but it might create confusion to users.
+
+
+<br><br>
+[HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
