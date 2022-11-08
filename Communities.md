@@ -37,6 +37,11 @@ Once the submission is confirmed you have two tabs, both shown below:
 
 ### Manage members of a community
 
+
+```diff
+Work in progress!
+```
+
 ## Future functionalities
 
 It is possible for a record to belong to more than one community, the primary (or default) one is the one used for the review process. Once a record is published, it can then be shown under other communities.
