@@ -22,8 +22,8 @@ A new panel will appear with a few options to select, which determine the level 
 Once the submission is confirmed you have two tabs, both shown below:
  * ` conversation` where you can add/review comments;
  * `record` shows a preview and gives a possibility to add more edits
-
 <br>
+
 ![After submission - conversation](https://user-images.githubusercontent.com/4155949/200453990-9185fa4b-5944-4cfa-bfce-7e6cc414106c.png)
 <br>
 
