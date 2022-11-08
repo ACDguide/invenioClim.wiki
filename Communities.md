@@ -11,7 +11,7 @@ To submit a record for review:
 *  save the draft, a new `submit for review` option will take the place of `publish`;
 *  when ready click `submit for review`
 
-<img width="800" alt="Before submit review" src="https://user-images.githubusercontent.com/4155949/200454012-fb65076a-2e8e-4211-a388-62e2d962adc2.png>
+<img width="800" alt="Before submit review" src="https://user-images.githubusercontent.com/4155949/200454012-fb65076a-2e8e-4211-a388-62e2d962adc2.png">
 <br>
 
 A new panel will appear with a few options to select, which determine the level of permission given to the community reviewers. We suggest to tick both options, so the reviewers can potentially apply corrections themselves. If you want more control you can leave them out, however, this might mean that you will be responsible for all the edits needed to complete the record.<br>
@@ -22,10 +22,12 @@ There is also an option to add a comment for the reviewers, it is useful to poin
 
 Once the submission is confirmed you have two tabs, both shown below:
  * ` conversation` where you can add/review comments;
- * `record` shows a preview and gives a possibility to add more edits
 <br>
 
 <img width="800" alt="After submission - conversation" src="https://user-images.githubusercontent.com/4155949/200453977-957eb2bd-5d08-4231-a2e0-2e6a8e041943.png">
+<br>
+ 
+* `record` shows a preview and gives a possibility to add more edits
 <br>
 
 <img width="800" alt="After submission - record" src="https://user-images.githubusercontent.com/4155949/200456159-d3c895c3-0247-4d5b-a877-f1ede9d504e2.png">
