@@ -1,5 +1,25 @@
 
-The portal is open to anyone looking for climate datasets. You can query the portal records in two ways:
+The portal is open to anyone looking for climate datasets and other resource available in Australia.
+We are striving to include as many resources as possible, we do not publish records only provide one place to list record published elsewhere. We are also listing resource not officially published like local replicas of climate datasets.
+There is no need to create an account unless you want to [become a contributor](), as all available records are visible.
+
+## Communities
+
+Currently there is one community ACDG that we use to review the records prior to make them available. Hence, all records are also listed under this community.
+In the future we are planning to add more communities to group records in category to facilitate discovery.
+As an example all the records used by a specific project could be grouped in that project community to help them discover
+
+## Queries
+ The portal allows a wide range of queries to subset the records.
+
+### Free text search
+<img width="310" alt="Screen Shot 2022-11-09 at 10 17 05 am" src="https://user-images.githubusercontent.com/4155949/200696613-47d90037-0a04-4f44-9b49-ad584125f7a7.png">
+
+A free text search box is available on the main page and on the navigation bar on all other pages.
+You can type any keyword you want to use, NB the query will only return exact matches, but you can use wildcards. To see some examples check the [search guide page](https://oneclimate.dmponline.cloud.edu.au/help/search) on the portal itself.
+This covers the query mechanism in detail and provides examples you can use as a base for your own queries.
+
+
 * With a free text search
 * By filtering based on categories: 
    * resource type: dataset, collection, software, web-services and their sub-types
