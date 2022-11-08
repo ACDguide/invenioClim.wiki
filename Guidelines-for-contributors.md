@@ -13,7 +13,8 @@ If you spot any wrong or missing information in one of our records:
 * If not, let us know by [creating an issue](https://github.com/ACDguide/invenioClim/issues/new/choose) on our invenioClim repository.
 * We will evaluate your submission and correct/add to record where applicable.
 
-A different kind of contribution is providing additional documentation to add value to the record. By review we mean any document, notebook, figures etc. which can add more information on the data, not elsewhere available in the listed record.
+A different kind of contribution is providing additional documentation to add value to the record. Any document, notebook, figures, etc. which can add more information on the data, not elsewhere available in the listed record.
+In particular, we welcome datasets evaluations, as these are really valuable and need specialised knowledge.
 As for record corrections we will evaluate the new material and add it to the record if suitable.
 
 
@@ -32,8 +33,13 @@ We will review your request and use the issue to ask updates and communication
 If you are interested you can contribute one or more records to the portal directly yourself. To do so:
 * contact paola.petrelli-at-utas.edu.au and ask to be added as a volunteer
 * we will create an account for you and get in touch to explain the process
-* check the detailed step by step guidance below to add a new record
+* check the detailed step by step guidance to add a new record
 
-### Communities 
+#### Adding a record
+It is important for the records to be as detailed and consistent as possible. To achieve this and to keep a provenance of record changes, we have designed a submission workflow making use of the `communities` functionality.<br>
+All records need to be submitted for review to the `ACDG community` before publication. Anyone who wants to be a reviewer can ask to join this community. Details on how to do so are given in the [Communities page](https://github.com/ACDguide/invenioClim/wiki/Communities).
+Once a record has been submitted the community members can give feedback via comments and/or edit the record.
+Once a record is accepted it is immediately published.
+While the record will be listed under the community, all record will be publicly visible and available in the main portal listing, too.
 
 
