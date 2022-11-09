@@ -62,5 +62,5 @@ This kind of query is useful to refine a `search box` query.<br><br>
 <br><br><br>
 As all these facets, except `resource_type`, are also labels, they are also shown on the side bar of the record view. <br>
 Clicking on one of the label will perform a query that returns all the records that have the same label.<br><br>
-<br><br><br><br><br><br><br><br><br><br><br><br.<br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
 [NEXT PAGE](https://github.com/ACDguide/invenioClim/wiki/How-to-query-the-portal)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
