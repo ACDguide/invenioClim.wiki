@@ -10,3 +10,6 @@ This is a community based project managed by the ACDG `Single Access` working gr
     * [Communities](https://github.com/ACDguide/invenioClim/wiki/Communities)
     * [Adding records](https://github.com/ACDguide/invenioClim/wiki/Add-a-record-step-by-step)
     * [Record schema](https://github.com/ACDguide/invenioClim/wiki/Record-schema)
+
+
+[NEXT PAGE](https://github.com/ACDguide/invenioClim/wiki/https://github.com/ACDguide/invenioClim/wiki/Single-Access-working-group)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
