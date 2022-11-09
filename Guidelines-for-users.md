@@ -23,7 +23,12 @@ This covers the query mechanism in detail and provides examples you can use as a
 ### Queries based on record attributes
 
 You can use the search box also to pass on structured queries based on the record attributes.
-The portal uses [opensearch]() 
+The portal uses [OpenSearch](https://opensearch.org) to manage queries. The `search guide` on the portal shows some examples of structured queries. To exploit this kind of search fully you have to be familiar with the record schema, some of the fields that can be used are
+
+metadata.title
+metadata.dates
+metadata.publication_date
+metadata.
 
 ### Filtering based on categories/keywords/tags 
    * resource type: dataset, collection, software, web-services and their sub-types
