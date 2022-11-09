@@ -5,9 +5,10 @@ There is no need to create an account unless you want to [become a contributor](
 
 ## Communities
 
-Currently there is one community ACDG that we use to review the records prior to make them available. Hence, all records are also listed under this community.
+Currently there is one community `ACDG` that we use to review the records prior to make them available. Hence, all records are also listed under this community.
 In the future we are planning to add more communities to group records in category to facilitate discovery.
 As an example all the records used by a specific project could be grouped in that project community to help them discover
+...
 
 ## Queries
  The portal allows a wide range of queries to subset the records.
@@ -19,9 +20,12 @@ A free text search box is available on the main page and on the navigation bar o
 You can type any keyword you want to use, NB the query will only return exact matches, but you can use wildcards. To see some examples check the [search guide page](https://oneclimate.dmponline.cloud.edu.au/help/search) on the portal itself.
 This covers the query mechanism in detail and provides examples you can use as a base for your own queries.
 
+### Queries based on record attributes
 
-* With a free text search
-* By filtering based on categories: 
+You can use the search box also to pass on structured queries based on the record attributes.
+The portal uses [opensearch]() 
+
+### Filtering based on categories/keywords/tags 
    * resource type: dataset, collection, software, web-services and their sub-types
    * regions and spatial resolution
    * realm
