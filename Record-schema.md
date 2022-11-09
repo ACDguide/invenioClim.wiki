@@ -1,3 +1,4 @@
+```json
 {
   "access": {
     "embargo": {
@@ -340,3 +341,4 @@
     "is_latest_draft": true
   }
 }
+```
