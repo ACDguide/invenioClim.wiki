@@ -5,9 +5,9 @@ There is no need to create an account unless you want to [become a contributor](
 
 ## Communities
 
-Currently there is one community `ACDG` that we use to review the records prior to make them available. Hence, all records are also listed under this community.
+Currently, there is one community `ACDG` that we use to review the records prior to make them available. Hence, all records are also listed under this community.
 In the future we are planning to add more communities to group records in category to facilitate discovery.
-As an example all the records used by a specific project could be grouped in that project community to help them discover
+As an example, a <Project> community could be set up to list all the records used by that specific project.
 ...
 
 ## Queries
@@ -23,15 +23,21 @@ This covers the query mechanism in detail and provides examples you can use as a
 ### Queries based on record attributes
 
 You can use the search box also to pass on structured queries based on the record attributes.
-The portal uses [OpenSearch](https://opensearch.org) to manage queries. The `search guide` on the portal shows some examples of structured queries. To exploit this kind of search fully you have to be familiar with the record schema, some of the fields that can be used are
+The portal uses [OpenSearch](https://opensearch.org) to manage queries. The `search guide` on the portal shows some examples of structured queries. To exploit this kind of search fully you have to be familiar with the [record schema](https://github.com/ACDguide/invenioClim/wiki/Record-schema), some of the fields that can be used are:
 
-metadata.title
-metadata.dates
-metadata.publication_date
-metadata.
+* created (refers to the metadata record)
+* metadata.creators.person_or_org.name
+* metadata.dates.date (this can be different kind, see guide for examples)
+* metadata.description
+* metadata.publication_date
+* metadata.publisher
+* metadata.title
+* status (published/unpublished)
 
 ### Filtering based on categories/keywords/tags 
-   * resource type: dataset, collection, software, web-services and their sub-types
+   
+
+* resource type: dataset, collection, software, web-services and their sub-types
    * regions and spatial resolution
    * realm
    * temporal extent and frequency
