@@ -34,13 +34,15 @@ The portal uses [OpenSearch](https://opensearch.org) to manage queries. The `sea
 * metadata.title
 * status (published/unpublished)
 
-### Filtering based on categories/keywords/tags 
+### Filtering based on facets 
    
+Queries can be also done, or refined, by using the facets listed on the left side bar.
 
-* resource type: dataset, collection, software, web-services and their sub-types
+<img align="left" width="345" alt="Screen Shot 2022-11-09 at 12 28 31 pm" src="https://user-images.githubusercontent.com/4155949/200717962-8e44c58b-2bcf-49e4-b648-8fc93503f526.png">
+   * resource type: dataset, collection, software, web-services and their sub-types
    * regions and spatial resolution
    * realm
-   * temporal extent and frequency
+   * frequency
    * file format
 
 
