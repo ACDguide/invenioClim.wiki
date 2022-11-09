@@ -39,11 +39,10 @@ The portal uses [OpenSearch](https://opensearch.org) to manage queries. The `sea
 Queries can be also done, or refined, by using the facets listed on the left side bar. The available categories are:<br>
 
 <img align="left" width="250" alt="Facets" src="https://user-images.githubusercontent.com/4155949/200717962-8e44c58b-2bcf-49e4-b648-8fc93503f526.png">
-<img align="right" width="300" alt="Side bar" src="https://user-images.githubusercontent.com/4155949/200721341-48eaf2b9-5cc5-4ca5-800d-ae278a7c94b5.png">
-<br><br>
+<img align="right" width="300" alt="Side bar" src="https://user-images.githubusercontent.com/4155949/200721341-48eaf2b9-5cc5-4ca5-800d-ae278a7c94b5.png"><br>
 
-.center[
-.bullets[
+<div position: relative; right: 200px; >
+
 * resource type 
 * regions
 * spatial resolution
@@ -51,7 +50,8 @@ Queries can be also done, or refined, by using the facets listed on the left sid
 * frequency
 * file format
 * subjects
-]]
+
+</div>
 <br>
 
 You can tick one or more boxes in each category to select the corresponding records.
