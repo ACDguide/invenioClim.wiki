@@ -7,8 +7,7 @@ There is no need to create an account unless you want to [become a contributor](
 
 Currently, there is one community `ACDG` that we use to review the records prior to make them available. Hence, all records are also listed under this community.
 In the future we are planning to add more communities to group records in category to facilitate discovery.
-As an example, a <Project> community could be set up to list all the records used by that specific project.
-...
+As an example, we set a demo for the [`NESP2 Climate Systems Hub`](https://oneclimate.dmponline.cloud.edu.au/communities/nesp-input?q=&l=list&p=1&s=10&sort=newest) so they can list here all the datasets that their community can use as input for their research.
 
 ## Queries
  The portal allows a wide range of queries to subset the records.
