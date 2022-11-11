@@ -57,10 +57,10 @@ You can tick one or more boxes in each category to select the corresponding reco
 All the terms in a category are defined by a vocabulary, and we try to use them whenever possible to provide consistent results.<br>
 This kind of query is useful to refine a `search box` query.<br><br>
 <br>
-<img align="right" width="300" alt="Side bar" src="https://user-images.githubusercontent.com/4155949/200721341-48eaf2b9-5cc5-4ca5-800d-ae278a7c94b5.png"><br><br><br>
+<img align="right" width="300" alt="Side bar" src="https://user-images.githubusercontent.com/4155949/201264504-b2fb5f91-ab64-4182-a852-c2da687b03af.png"><br><br><br>
 <br><br><br>
 As all these facets, except `resource_type`, are also labels, they are also shown on the side bar of the record view. <br>
 Clicking on one of the label will perform a query that returns all the records that have the same label.<br><br>
-A special label is the `temporal coverage` this is added when has been provided for a dataset record, by clicking on it the query will return all other records that overlap in time.
+A special label is the `temporal coverage` this is added when has been provided for a dataset record, by clicking on it the query will return all the other records that overlap in time.
 <br><br><br><br><br><br><br><br><br><br><br><br><br>
 [NEXT PAGE](https://github.com/ACDguide/invenioClim/wiki/Guidelines-for-contributors)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [HOME](https://github.com/ACDguide/invenioClim/wiki/ACDG-data-portal)
