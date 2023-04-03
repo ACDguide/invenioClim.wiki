@@ -1,4 +1,4 @@
-The InvenioClim repository is the Australian Climate Data Guide implementation of [invenioRDM](https://inveniordm.docs.cern.ch/) to build a metadata portal listing [climate research resources available in Australia](https://oneclimate.dmponline.cloud.edu.au) from multiple data repositories.
+The InvenioClim repository is the Australian Climate Data Guide implementation of [invenioRDM](https://inveniordm.docs.cern.ch/) to build a metadata portal listing [climate research resources available in Australia](https://oneclimate.acdguide.cloud.edu.au) from multiple data repositories.
 
 This is a community based project managed by the ACDG `Single Access` working group. This is a group of Australian climate community self-nominated representatives. Anyone is welcome to join the group or to contribute independently to the metadata portal the group is developing. 
 
