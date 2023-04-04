@@ -40,7 +40,7 @@ It is important for the records to be as detailed and consistent as possible. To
 All records need to be submitted for review to the `ACDG community` before publication. Anyone who wants to be a reviewer can ask to join this community. Details on how to do so are given in the [Communities page](https://github.com/ACDguide/invenioClim/wiki/Communities).
 Once a record has been submitted the community members can give feedback via comments and/or edit the record.
 Once a record is accepted it is immediately published.
-While the record will be listed under the community, all record will be publicly visible and available in the main portal listing, too.
+While the record will be listed under the community, all records will be publicly visible and available in the main portal listing, too.
 
 The [Adding a record step by step page](https://github.com/ACDguide/invenioClim/wiki/Add-a-record-step-by-step) gives detailed instructions on how fill in the record deposit form.
 
